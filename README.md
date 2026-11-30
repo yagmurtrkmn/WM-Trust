@@ -4,12 +4,12 @@
 
 ### Beyond Perceptual Fidelity: Auditing World Model Trustworthiness and Causal Consistency
 
-Tarık Buğra Akbaş<sup>1*</sup>, Sude Önder<sup>2*</sup>, Omer Burak Cinar<sup>3*</sup>, Yağmur Türkmen<sup>1*</sup>, Sinan Kalkan<sup>1</sup>, Jiaee Cheong<sup>4,5,6</sup>
+Tarık Buğra Akbaş<sup>1*</sup>, Sude Önder<sup>2*</sup>, Omer Burak Cinar<sup>3*</sup>, Yağmur Türkmen<sup>1*</sup>, Sinan Kalkan<sup>1&dagger;</sup>, Jiaee Cheong<sup>4,5,6&dagger;</sup>
 
 <sup>1</sup>Middle East Technical University &nbsp; <sup>2</sup>Bilkent University &nbsp; <sup>3</sup>Texas A&M University – College Station<br>
 <sup>4</sup>Massachusetts Institute of Technology &nbsp; <sup>5</sup>Harvard University &nbsp; <sup>6</sup>University of Cambridge
 
-<sup>*</sup>Equal contribution
+<sup>*</sup>Equal contribution &nbsp; <sup>&dagger;</sup>Equal senior contribution
 
 [**Project page**](https://sudeonder.github.io/wm-trust/) · **arXiv** (coming soon) · [**Citation**](#citation)
 
