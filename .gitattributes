@@ -1,0 +1,20 @@
+# Line endings are decided here rather than by whoever's machine last wrote the file.
+#
+# Three studies merged into this repository from three laptops. One pass through a Windows tool
+# rewrote 37 result files and a vendored benchmark from CRLF to LF, which git reports as every
+# line changing: 373 lines "changed" in a file whose content was identical. It also left a byte
+# order mark at the start of 11 files. Neither altered a number, but both hide real changes in
+# noise and both break a byte-for-byte claim about a vendored file.
+#
+# LF everywhere, in the repository and in the working tree, on every machine.
+* text=auto eol=lf
+
+# Binary: never touch these, and never try to diff them as text.
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.npz binary
+*.npy binary
+*.pt binary
+*.gz binary

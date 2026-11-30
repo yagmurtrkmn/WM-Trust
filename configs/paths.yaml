@@ -1,0 +1,11 @@
+# Where datasets, model weights and outputs live. Edit these, or set an environment variable of the
+# same name. Relative paths are taken from the repository root.
+DATA_ROOT: data            # datasets
+CKPT_ROOT: checkpoints     # model weights
+OUT_ROOT: outputs          # generated frames, score JSONs and tables
+MANIFEST_DIR: pipelines/driving/manifests   # clip lists: which frames make each clip
+EXTERNAL_ROOT: external    # third-party code cloned as is (guided-diffusion, SAM 3, EWMBench)
+SAM3_PYTHON: ~/miniconda3/envs/sam3/bin/python   # interpreter of the separate SAM 3 environment
+VISTA_DIR: pipelines/driving/Vista   # Vista clone, with ckpts/vista.safetensors and annos/nuScenes_val.json
+READER_DIR: outputs/repe   # reader directions and object readers; the probing job fits them into OUT_ROOT/repe
+FONT_FILE: DejaVuSans.ttf   # any TTF font; the CLIP push scripts label their preview GIFs with it

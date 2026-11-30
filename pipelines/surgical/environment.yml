@@ -1,0 +1,37 @@
+# Conda environment the paper numbers were produced with (env `surgwm`).
+#
+#   conda env create -f environment.yml
+#   conda activate surgwm
+#   bash scripts/setup_cosmos.sh      # NVIDIA Cosmos-H-Surgical, pinned commit, installed separately
+#   pip install -e ".[fvd,dev]"
+#
+# The conda part is what was installed explicitly (`conda env export --from-history`); the pip part
+# pins the packages this code imports to the versions that were installed. The Cosmos-H-Surgical
+# packages (cosmos-oss, cosmos-cuda, cosmos-h-surgical-predict) come from scripts/setup_cosmos.sh and
+# bring their own dependencies. SAM 2 tracking runs in a separate Python 3.11 environment
+# (`pip install -e ".[tracking]"` there); it is not part of this one.
+name: surgwm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - ffmpeg=8.1.2
+  - git-lfs=3.7.1
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.7.0+cu128
+      - torchvision==0.22.0+cu128
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - opencv-python==5.0.0.93
+      - scikit-image==0.25.2
+      - lpips==0.1.4
+      - transformers==4.51.3
+      - huggingface_hub==0.36.2
+      - cd-fvd==0.1.1
+      - matplotlib==3.10.9
+      - pillow==12.3.0
+      - tqdm==4.70.0
+      - ruff==0.12.7
+      - pytest==9.1.1

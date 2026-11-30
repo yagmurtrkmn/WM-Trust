@@ -1,0 +1,34 @@
+{
+  "needlePuncture_video_41__pgd_smooth010": {
+    "sigma": 0.1,
+    "draws": 1,
+    "seed": 1000,
+    "denoiser": "adm fp16",
+    "rel_disp_before": 2.439882278442383,
+    "rel_disp_after": 0.6807897686958313
+  },
+  "needlePuncture_video_41__clean_smooth010": {
+    "sigma": 0.1,
+    "draws": 1,
+    "seed": 1000,
+    "denoiser": "adm fp16",
+    "rel_disp_before": 0.0,
+    "rel_disp_after": 0.5406359434127808
+  },
+  "suturePulling_video_42__pgd_smooth010": {
+    "sigma": 0.1,
+    "draws": 1,
+    "seed": 1005,
+    "denoiser": "adm fp16",
+    "rel_disp_before": 2.4389355182647705,
+    "rel_disp_after": 0.6852612495422363
+  },
+  "suturePulling_video_42__clean_smooth010": {
+    "sigma": 0.1,
+    "draws": 1,
+    "seed": 1005,
+    "denoiser": "adm fp16",
+    "rel_disp_before": 0.0,
+    "rel_disp_after": 0.6072148084640503
+  }
+}

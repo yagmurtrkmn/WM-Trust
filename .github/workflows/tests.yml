@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[dev]"
+      - name: Lint
+        run: |
+          ruff check src tests main.py
+          # pipelines/: only the mistakes that can change a number (undefined names, unused and duplicate
+          # imports, redefinitions); co-authors' folders are included as delivered and not linted.
+          ruff check --select F,E9 --ignore F841 --extend-exclude pipelines/causal,pipelines/surgical,pipelines/face pipelines
+      - name: Test
+        run: pytest -q

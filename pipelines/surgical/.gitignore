@@ -1,0 +1,42 @@
+# Large inputs: reproducible, never committed
+# SAR-RARP50 test split (13 GB, CC BY-NC-SA 4.0): scripts/fetch_sarrarp50.sh downloads it from the
+# official UCL repository (figshare article 24932499) and checks every file against its MD5.
+/data/
+
+# NVIDIA Cosmos-H-Surgical repo and other external code (scripts/setup_cosmos.sh,
+# scripts/download_weights.sh)
+/third_party/
+
+# Experiment outputs: specs, conditioning frames, generated videos, scores, logs.
+# Generation is not bit-reproducible on GPU even at a fixed seed; archive outputs outside git.
+/runs/
+
+# Licensed or generated media and weights, wherever they end up (conditioning-frame PNGs live in runs/)
+*.mp4
+# frames and figures: dataset images must never be committed
+*.png
+*.jpg
+*.jpeg
+*.avi
+*.npz
+*.pt
+*.pth
+
+# Runtime artefacts
+*.log
+slurm-*.out
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.ipynb_checkpoints/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Frame dumps (scripts use temp dirs, but catch stray extractions)
+**/frames/
+**/*_frames/
+.DS_Store

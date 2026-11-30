@@ -1,0 +1,49 @@
+# Data, checkpoints, saved frames, features and videos never enter the repository.
+# Configs carry their paths.
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npz
+*.npy
+*.mp4
+*.parquet
+ckpt/
+checkpoints/
+external/
+data/
+frames/
+outputs/
+logs/
+
+# Cluster job files are machine specific; templates live in jobs/ once they exist
+*.slurm
+*.sbatch
+
+# Tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.vscode/
+
+# Local notes for our Claude sessions; shared by hand, never committed
+.claude/
+
+# Raw code gathered before cleanup; local only, never committed
+collected/
+
+# working note from the 28 September reorganisation, kept locally
+pipelines/driving/REORG.md
+
+# Cluster-local: the 108 GB run store, and symlinks to the model checkouts
+pipelines/driving/results/
+pipelines/driving/Vista
+pipelines/driving/sam3_eval
+# The surgical code ships its slurm scripts, and its package has a module folder named data/.
+!pipelines/surgical/**/*.sbatch
+!pipelines/surgical/src/surgwm/data/

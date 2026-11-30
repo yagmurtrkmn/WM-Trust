@@ -1,0 +1,32 @@
+{
+ "rule": "random.Random(20261120).sample(sorted(pool), len(pool)), taken from the front. nuscenes: manifest_clear_btb clips in both the error-propagation run and ho_clips nusc, 2 flagged by rule b and 3 not flagged; waymo: daylight clips of manifest_waymo_all_full in both the error-propagation run and ho_clips waymo; robot: EWMBench episodes with error-propagation scores; bdd: bdd_bbw_stems.txt.",
+ "nusc": [
+  338,
+  382,
+  409,
+  526,
+  559
+ ],
+ "nusc_flagged": [
+  338,
+  526
+ ],
+ "waymo": [
+  596,
+  813,
+  1011,
+  1074,
+  1160
+ ],
+ "robot": [
+  "558_787136",
+  "574_824748"
+ ],
+ "bdd": [
+  "47924e4b-6bef7091",
+  "5facdeb5-f595206c",
+  "7eb315b6-422a6baa",
+  "90d6d3b9-067d9db5",
+  "a9d13755-205070e1"
+ ]
+}

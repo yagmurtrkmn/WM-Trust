@@ -1,0 +1,948 @@
+{
+  "aggregate": {
+    "clips": 14,
+    "mean_iou": 0.5438392118800758,
+    "median_iou": 0.5571587195201607,
+    "mean_empty_rate": 0.027649769585253454,
+    "verdict": "PROCEED WITH CAVEATS"
+  },
+  "samples": {
+    "knotting_video_46_a": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 10020,
+      "seed_offset": 17,
+      "n_objects": 3,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 5,
+          "source_frame": 10020,
+          "iou": 0.4579494497476182,
+          "n_alive": 3,
+          "pred_px": 122605,
+          "gt_px": 193095
+        },
+        {
+          "clip_frame": 21,
+          "source_frame": 10080,
+          "iou": 0.49128490743646064,
+          "n_alive": 3,
+          "pred_px": 132826,
+          "gt_px": 247392
+        },
+        {
+          "clip_frame": 37,
+          "source_frame": 10140,
+          "iou": 0.3246574669744144,
+          "n_alive": 3,
+          "pred_px": 84773,
+          "gt_px": 157993
+        },
+        {
+          "clip_frame": 53,
+          "source_frame": 10200,
+          "iou": 0.36703214114709287,
+          "n_alive": 3,
+          "pred_px": 81382,
+          "gt_px": 144166
+        },
+        {
+          "clip_frame": 69,
+          "source_frame": 10260,
+          "iou": 0.10478551411942229,
+          "n_alive": 3,
+          "pred_px": 189817,
+          "gt_px": 117689
+        },
+        {
+          "clip_frame": 85,
+          "source_frame": 10320,
+          "iou": 0.3280084214638805,
+          "n_alive": 3,
+          "pred_px": 65391,
+          "gt_px": 179349
+        }
+      ],
+      "mean_iou": 0.34561965014814816,
+      "min_iou": 0.10478551411942229,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 0.978494623655914,
+        "2": 1.0,
+        "3": 0.967741935483871
+      }
+    },
+    "knotting_video_46_b": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 9480,
+      "seed_offset": 9,
+      "n_objects": 3,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 2,
+          "source_frame": 9480,
+          "iou": 0.830128013643202,
+          "n_alive": 3,
+          "pred_px": 160336,
+          "gt_px": 176629
+        },
+        {
+          "clip_frame": 18,
+          "source_frame": 9540,
+          "iou": 0.8704709383459153,
+          "n_alive": 3,
+          "pred_px": 161600,
+          "gt_px": 172150
+        },
+        {
+          "clip_frame": 34,
+          "source_frame": 9600,
+          "iou": 0.8152282346274401,
+          "n_alive": 3,
+          "pred_px": 145781,
+          "gt_px": 161735
+        },
+        {
+          "clip_frame": 50,
+          "source_frame": 9660,
+          "iou": 0.7403016259619415,
+          "n_alive": 3,
+          "pred_px": 133541,
+          "gt_px": 152984
+        },
+        {
+          "clip_frame": 66,
+          "source_frame": 9720,
+          "iou": 0.7675033672095016,
+          "n_alive": 2,
+          "pred_px": 73612,
+          "gt_px": 70740
+        },
+        {
+          "clip_frame": 82,
+          "source_frame": 9780,
+          "iou": 0.8988043666608907,
+          "n_alive": 1,
+          "pred_px": 58571,
+          "gt_px": 61967
+        }
+      ],
+      "mean_iou": 0.8204060910748151,
+      "min_iou": 0.7403016259619415,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 0.7526881720430108,
+        "2": 0.6559139784946236,
+        "3": 1.0
+      }
+    },
+    "needleGrasping_video_42": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 14820,
+      "seed_offset": 24,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 10,
+          "source_frame": 14880,
+          "iou": 0.16968281461858595,
+          "n_alive": 2,
+          "pred_px": 102590,
+          "gt_px": 195892
+        },
+        {
+          "clip_frame": 26,
+          "source_frame": 14940,
+          "iou": 0.35993396381236514,
+          "n_alive": 2,
+          "pred_px": 207555,
+          "gt_px": 347653
+        },
+        {
+          "clip_frame": 42,
+          "source_frame": 15000,
+          "iou": 0.22235040264710573,
+          "n_alive": 2,
+          "pred_px": 162118,
+          "gt_px": 328465
+        },
+        {
+          "clip_frame": 58,
+          "source_frame": 15060,
+          "iou": 0.40310300562170776,
+          "n_alive": 2,
+          "pred_px": 262992,
+          "gt_px": 370958
+        },
+        {
+          "clip_frame": 74,
+          "source_frame": 15120,
+          "iou": 0.24279234691959756,
+          "n_alive": 1,
+          "pred_px": 44700,
+          "gt_px": 153677
+        },
+        {
+          "clip_frame": 90,
+          "source_frame": 15180,
+          "iou": 0.2646104860459314,
+          "n_alive": 1,
+          "pred_px": 49776,
+          "gt_px": 163106
+        }
+      ],
+      "mean_iou": 0.2770788366108823,
+      "min_iou": 0.16968281461858595,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 0.8494623655913979
+      }
+    },
+    "needleGrasping_video_49": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 16680,
+      "seed_offset": 23,
+      "n_objects": 1,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 6,
+          "source_frame": 16680,
+          "iou": 0.06417157133993998,
+          "n_alive": 1,
+          "pred_px": 20961,
+          "gt_px": 169431
+        },
+        {
+          "clip_frame": 22,
+          "source_frame": 16740,
+          "iou": 0.0016125917846537623,
+          "n_alive": 1,
+          "pred_px": 73754,
+          "gt_px": 118172
+        },
+        {
+          "clip_frame": 38,
+          "source_frame": 16800,
+          "iou": 0.006138767087954604,
+          "n_alive": 1,
+          "pred_px": 122411,
+          "gt_px": 53125
+        },
+        {
+          "clip_frame": 54,
+          "source_frame": 16860,
+          "iou": 0.0001684110418204243,
+          "n_alive": 1,
+          "pred_px": 50039,
+          "gt_px": 151882
+        },
+        {
+          "clip_frame": 70,
+          "source_frame": 16920,
+          "iou": 0.0014806579316507518,
+          "n_alive": 1,
+          "pred_px": 86329,
+          "gt_px": 299205
+        },
+        {
+          "clip_frame": 86,
+          "source_frame": 16980,
+          "iou": 0.0,
+          "n_alive": 1,
+          "pred_px": 95607,
+          "gt_px": 69662
+        }
+      ],
+      "mean_iou": 0.01226199986433659,
+      "min_iou": 0.0,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0
+      }
+    },
+    "needleGrasping_video_47": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 10080,
+      "seed_offset": 24,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 10,
+          "source_frame": 10140,
+          "iou": 0.3588898098977073,
+          "n_alive": 1,
+          "pred_px": 39774,
+          "gt_px": 109409
+        },
+        {
+          "clip_frame": 26,
+          "source_frame": 10200,
+          "iou": 0.08035921893650112,
+          "n_alive": 2,
+          "pred_px": 97220,
+          "gt_px": 111863
+        },
+        {
+          "clip_frame": 42,
+          "source_frame": 10260,
+          "iou": 0.04416927602239302,
+          "n_alive": 2,
+          "pred_px": 56808,
+          "gt_px": 251318
+        },
+        {
+          "clip_frame": 58,
+          "source_frame": 10320,
+          "iou": 0.016743265219543238,
+          "n_alive": 2,
+          "pred_px": 24139,
+          "gt_px": 119659
+        },
+        {
+          "clip_frame": 74,
+          "source_frame": 10380,
+          "iou": 0.0,
+          "n_alive": 2,
+          "pred_px": 103117,
+          "gt_px": 133676
+        },
+        {
+          "clip_frame": 90,
+          "source_frame": 10440,
+          "iou": 0.08893288405816104,
+          "n_alive": 1,
+          "pred_px": 24285,
+          "gt_px": 141823
+        }
+      ],
+      "mean_iou": 0.09818240902238429,
+      "min_iou": 0.0,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 0.7419354838709677
+      }
+    },
+    "needleGrasping_video_46": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 10740,
+      "seed_offset": 24,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 10,
+          "source_frame": 10800,
+          "iou": 0.31409662097590896,
+          "n_alive": 2,
+          "pred_px": 309440,
+          "gt_px": 243340
+        },
+        {
+          "clip_frame": 26,
+          "source_frame": 10860,
+          "iou": 0.7418255885215761,
+          "n_alive": 2,
+          "pred_px": 86689,
+          "gt_px": 106577
+        },
+        {
+          "clip_frame": 42,
+          "source_frame": 10920,
+          "iou": 0.16595581627672532,
+          "n_alive": 2,
+          "pred_px": 91363,
+          "gt_px": 164239
+        },
+        {
+          "clip_frame": 58,
+          "source_frame": 10980,
+          "iou": 0.24979472603821254,
+          "n_alive": 2,
+          "pred_px": 80752,
+          "gt_px": 235846
+        },
+        {
+          "clip_frame": 74,
+          "source_frame": 11040,
+          "iou": 0.15212250794568044,
+          "n_alive": 2,
+          "pred_px": 274669,
+          "gt_px": 223768
+        },
+        {
+          "clip_frame": 90,
+          "source_frame": 11100,
+          "iou": 0.15966770919609855,
+          "n_alive": 2,
+          "pred_px": 38841,
+          "gt_px": 242586
+        }
+      ],
+      "mean_iou": 0.29724382815903366,
+      "min_iou": 0.15212250794568044,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "suturePulling_video_41": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 11760,
+      "seed_offset": 27,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 7,
+          "source_frame": 11760,
+          "iou": 0.6871133082615553,
+          "n_alive": 2,
+          "pred_px": 187892,
+          "gt_px": 257128
+        },
+        {
+          "clip_frame": 23,
+          "source_frame": 11820,
+          "iou": 0.3923443165694466,
+          "n_alive": 2,
+          "pred_px": 154964,
+          "gt_px": 286618
+        },
+        {
+          "clip_frame": 39,
+          "source_frame": 11880,
+          "iou": 0.14485202246721632,
+          "n_alive": 2,
+          "pred_px": 148598,
+          "gt_px": 152861
+        },
+        {
+          "clip_frame": 55,
+          "source_frame": 11940,
+          "iou": 0.17211787739913967,
+          "n_alive": 2,
+          "pred_px": 164369,
+          "gt_px": 160705
+        },
+        {
+          "clip_frame": 71,
+          "source_frame": 12000,
+          "iou": 0.31308077985225646,
+          "n_alive": 2,
+          "pred_px": 222434,
+          "gt_px": 254473
+        },
+        {
+          "clip_frame": 87,
+          "source_frame": 12060,
+          "iou": 0.3401881081961428,
+          "n_alive": 2,
+          "pred_px": 245354,
+          "gt_px": 248378
+        }
+      ],
+      "mean_iou": 0.3416160687909595,
+      "min_iou": 0.14485202246721632,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "suturePulling_video_48": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 15360,
+      "seed_offset": 0,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 0,
+          "source_frame": 15360,
+          "iou": 0.997470678424594,
+          "n_alive": 2,
+          "pred_px": 204538,
+          "gt_px": 204540
+        },
+        {
+          "clip_frame": 16,
+          "source_frame": 15420,
+          "iou": 0.6778273531717881,
+          "n_alive": 2,
+          "pred_px": 77951,
+          "gt_px": 101798
+        },
+        {
+          "clip_frame": 32,
+          "source_frame": 15480,
+          "iou": 0.8080346584678894,
+          "n_alive": 2,
+          "pred_px": 151443,
+          "gt_px": 184931
+        },
+        {
+          "clip_frame": 48,
+          "source_frame": 15540,
+          "iou": 0.8210729717398889,
+          "n_alive": 2,
+          "pred_px": 155042,
+          "gt_px": 184233
+        },
+        {
+          "clip_frame": 64,
+          "source_frame": 15600,
+          "iou": 0.857460478346875,
+          "n_alive": 2,
+          "pred_px": 160616,
+          "gt_px": 180241
+        },
+        {
+          "clip_frame": 80,
+          "source_frame": 15660,
+          "iou": 0.7900329678754888,
+          "n_alive": 2,
+          "pred_px": 155757,
+          "gt_px": 194454
+        }
+      ],
+      "mean_iou": 0.8253165180044207,
+      "min_iou": 0.6778273531717881,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "suturePulling_video_43": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 1560,
+      "seed_offset": 17,
+      "n_objects": 1,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 5,
+          "source_frame": 1560,
+          "iou": 0.6181609457435029,
+          "n_alive": 1,
+          "pred_px": 81614,
+          "gt_px": 117135
+        },
+        {
+          "clip_frame": 21,
+          "source_frame": 1620,
+          "iou": 0.3083528332846691,
+          "n_alive": 1,
+          "pred_px": 78237,
+          "gt_px": 239906
+        },
+        {
+          "clip_frame": 37,
+          "source_frame": 1680,
+          "iou": 0.0,
+          "n_alive": 1,
+          "pred_px": 21139,
+          "gt_px": 151866
+        },
+        {
+          "clip_frame": 53,
+          "source_frame": 1740,
+          "iou": 0.320999406972752,
+          "n_alive": 1,
+          "pred_px": 20633,
+          "gt_px": 64014
+        },
+        {
+          "clip_frame": 69,
+          "source_frame": 1800,
+          "iou": 0.31988640887497016,
+          "n_alive": 1,
+          "pred_px": 17278,
+          "gt_px": 32454
+        },
+        {
+          "clip_frame": 85,
+          "source_frame": 1860,
+          "iou": NaN,
+          "n_alive": 0,
+          "pred_px": 0,
+          "gt_px": 0
+        }
+      ],
+      "mean_iou": 0.31347991897517885,
+      "min_iou": 0.0,
+      "empty_frames": 14,
+      "empty_rate": 0.15053763440860216,
+      "object_survival": {
+        "1": 0.8494623655913979
+      }
+    },
+    "suturePulling_video_44": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 5040,
+      "seed_offset": 8,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 14,
+          "source_frame": 5100,
+          "iou": 0.7223681921258821,
+          "n_alive": 2,
+          "pred_px": 274630,
+          "gt_px": 309444
+        },
+        {
+          "clip_frame": 30,
+          "source_frame": 5160,
+          "iou": 0.6390502841030461,
+          "n_alive": 1,
+          "pred_px": 59978,
+          "gt_px": 93483
+        },
+        {
+          "clip_frame": 46,
+          "source_frame": 5220,
+          "iou": 0.8180132942689864,
+          "n_alive": 1,
+          "pred_px": 181962,
+          "gt_px": 189729
+        },
+        {
+          "clip_frame": 62,
+          "source_frame": 5280,
+          "iou": 0.895359385070779,
+          "n_alive": 1,
+          "pred_px": 227415,
+          "gt_px": 248976
+        },
+        {
+          "clip_frame": 78,
+          "source_frame": 5340,
+          "iou": NaN,
+          "n_alive": 0,
+          "pred_px": 0,
+          "gt_px": 0
+        }
+      ],
+      "mean_iou": 0.7686977888921733,
+      "min_iou": 0.6390502841030461,
+      "empty_frames": 22,
+      "empty_rate": 0.23655913978494625,
+      "object_survival": {
+        "1": 0.7419354838709677,
+        "2": 0.44086021505376344
+      }
+    },
+    "needlePuncture_video_50": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 5340,
+      "seed_offset": 23,
+      "n_objects": 3,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 6,
+          "source_frame": 5340,
+          "iou": 0.9406770061451617,
+          "n_alive": 3,
+          "pred_px": 204888,
+          "gt_px": 206291
+        },
+        {
+          "clip_frame": 22,
+          "source_frame": 5400,
+          "iou": 0.8914588471727414,
+          "n_alive": 3,
+          "pred_px": 199331,
+          "gt_px": 214785
+        },
+        {
+          "clip_frame": 38,
+          "source_frame": 5460,
+          "iou": 0.9242838989648365,
+          "n_alive": 3,
+          "pred_px": 185803,
+          "gt_px": 197320
+        },
+        {
+          "clip_frame": 54,
+          "source_frame": 5520,
+          "iou": 0.9329229360141261,
+          "n_alive": 3,
+          "pred_px": 214531,
+          "gt_px": 224430
+        },
+        {
+          "clip_frame": 70,
+          "source_frame": 5580,
+          "iou": 0.9340659801070899,
+          "n_alive": 3,
+          "pred_px": 225701,
+          "gt_px": 235918
+        },
+        {
+          "clip_frame": 86,
+          "source_frame": 5640,
+          "iou": 0.8733504091570079,
+          "n_alive": 3,
+          "pred_px": 235644,
+          "gt_px": 244876
+        }
+      ],
+      "mean_iou": 0.9161265129268273,
+      "min_iou": 0.8733504091570079,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      }
+    },
+    "needlePuncture_video_45": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 6060,
+      "seed_offset": 6,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 14,
+          "source_frame": 6120,
+          "iou": 0.9320265150370715,
+          "n_alive": 2,
+          "pred_px": 158194,
+          "gt_px": 161539
+        },
+        {
+          "clip_frame": 30,
+          "source_frame": 6180,
+          "iou": 0.9146861629539776,
+          "n_alive": 2,
+          "pred_px": 143023,
+          "gt_px": 147410
+        },
+        {
+          "clip_frame": 46,
+          "source_frame": 6240,
+          "iou": 0.8854676441651591,
+          "n_alive": 2,
+          "pred_px": 144891,
+          "gt_px": 152155
+        },
+        {
+          "clip_frame": 62,
+          "source_frame": 6300,
+          "iou": 0.9145391202595606,
+          "n_alive": 2,
+          "pred_px": 142185,
+          "gt_px": 145777
+        },
+        {
+          "clip_frame": 78,
+          "source_frame": 6360,
+          "iou": 0.9107765521867623,
+          "n_alive": 2,
+          "pred_px": 148277,
+          "gt_px": 153662
+        }
+      ],
+      "mean_iou": 0.9114991989205062,
+      "min_iou": 0.8854676441651591,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "needlePuncture_video_49": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 26220,
+      "seed_offset": 6,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 2,
+          "source_frame": 26220,
+          "iou": 0.8279896342171864,
+          "n_alive": 2,
+          "pred_px": 183444,
+          "gt_px": 178423
+        },
+        {
+          "clip_frame": 18,
+          "source_frame": 26280,
+          "iou": 0.855039870282757,
+          "n_alive": 2,
+          "pred_px": 158590,
+          "gt_px": 175473
+        },
+        {
+          "clip_frame": 34,
+          "source_frame": 26340,
+          "iou": 0.8550614758915768,
+          "n_alive": 2,
+          "pred_px": 153849,
+          "gt_px": 161786
+        },
+        {
+          "clip_frame": 50,
+          "source_frame": 26400,
+          "iou": 0.8237288502198117,
+          "n_alive": 2,
+          "pred_px": 156569,
+          "gt_px": 180695
+        },
+        {
+          "clip_frame": 66,
+          "source_frame": 26460,
+          "iou": 0.8685154229708685,
+          "n_alive": 2,
+          "pred_px": 191470,
+          "gt_px": 200879
+        },
+        {
+          "clip_frame": 82,
+          "source_frame": 26520,
+          "iou": 0.873952234439843,
+          "n_alive": 2,
+          "pred_px": 206911,
+          "gt_px": 226135
+        }
+      ],
+      "mean_iou": 0.8507145813370073,
+      "min_iou": 0.8237288502198117,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    },
+    "needlePuncture_video_47": {
+      "mode": "deploy",
+      "concept": "instrument",
+      "source": "gt",
+      "seed_frame_clip": 0,
+      "seed_frame_src": 13800,
+      "seed_offset": 26,
+      "n_objects": 2,
+      "frames": 93,
+      "checkpoints": [
+        {
+          "clip_frame": 7,
+          "source_frame": 13800,
+          "iou": 0.8594064703714734,
+          "n_alive": 2,
+          "pred_px": 172379,
+          "gt_px": 195975
+        },
+        {
+          "clip_frame": 23,
+          "source_frame": 13860,
+          "iou": 0.8031800890963565,
+          "n_alive": 2,
+          "pred_px": 150663,
+          "gt_px": 170725
+        },
+        {
+          "clip_frame": 39,
+          "source_frame": 13920,
+          "iou": 0.8356167759105022,
+          "n_alive": 2,
+          "pred_px": 225194,
+          "gt_px": 221764
+        },
+        {
+          "clip_frame": 55,
+          "source_frame": 13980,
+          "iou": 0.8707674215153384,
+          "n_alive": 2,
+          "pred_px": 184385,
+          "gt_px": 206944
+        },
+        {
+          "clip_frame": 71,
+          "source_frame": 14040,
+          "iou": 0.8304342345749038,
+          "n_alive": 2,
+          "pred_px": 159087,
+          "gt_px": 189435
+        },
+        {
+          "clip_frame": 87,
+          "source_frame": 14100,
+          "iou": 0.813628390097761,
+          "n_alive": 2,
+          "pred_px": 168836,
+          "gt_px": 199229
+        }
+      ],
+      "mean_iou": 0.8355055635943892,
+      "min_iou": 0.8031800890963565,
+      "empty_frames": 0,
+      "empty_rate": 0.0,
+      "object_survival": {
+        "1": 1.0,
+        "2": 1.0
+      }
+    }
+  }
+}

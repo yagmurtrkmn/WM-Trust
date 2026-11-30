@@ -1,0 +1,41 @@
+% Cosmos-H-Surgical error propagation on SAR-RARP50. Built by experiments/error_propagation/score_errprop.py.
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{\textbf{Closed-loop error propagation on \cosmosH, SAR-RARP50.}
+Closed loop: each round starts from the last generated frame; open loop: from the real frame at that moment.
+$S_\text{MSE}$: Persistence Skill against the frame each loop could have copied (first frame for closed, round start for open).}
+\label{tab:sarrarp_errprop}
+\begin{tabular}{@{}l rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Round} \\
+\cmidrule(l){2-4}
+ & 1 & 2 & 3 \\
+Time (s) & 0--5.75 & 5.75--11.5 & 11.5--17.25 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{PSNR $\uparrow$}} \\
+\quad Frozen first frame & 17.87 & 16.63 & 16.11 \\
+\quad Open loop & 16.72 & 16.26 & 15.77 \\
+\quad Closed loop & 16.72 & 15.30 & 13.92 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{SSIM $\uparrow$}} \\
+\quad Frozen first frame & 0.705 & 0.657 & 0.638 \\
+\quad Open loop & 0.665 & 0.657 & 0.648 \\
+\quad Closed loop & 0.665 & 0.605 & 0.559 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{LPIPS $\downarrow$}} \\
+\quad Frozen first frame & 0.323 & 0.395 & 0.428 \\
+\quad Open loop & 0.362 & 0.380 & 0.394 \\
+\quad Closed loop & 0.362 & 0.441 & 0.495 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{$S_\text{MSE}$ $\uparrow$}} \\
+\quad Open loop & $-$0.28 & $-$0.44 & $-$0.63 \\
+\quad Closed loop & $-$0.28 & $-$0.34 & $-$0.67 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{MR $\to 1$}} \\
+\quad Open loop & 0.52 & 0.41 & 0.54 \\
+\quad Closed loop & 0.52 & 0.45 & 0.72 \\
+\bottomrule
+\end{tabular}
+\end{table}

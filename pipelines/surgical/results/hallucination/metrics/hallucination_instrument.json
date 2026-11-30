@@ -1,0 +1,279 @@
+{
+  "gate": {
+    "mean_iou": 0.6,
+    "min_iou": 0.5
+  },
+  "n_passing": 7,
+  "samples": {
+    "knotting_video_46_b": {
+      "seed_frame": 9480,
+      "n_seeded": 3,
+      "real": {
+        "frames": 93,
+        "n_seeded": 3,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 0.7526881720430108,
+          "2": 0.6559139784946236,
+          "3": 1.0
+        },
+        "survival_min": 0.6559139784946236,
+        "disappearances": 3,
+        "reappearances": 2,
+        "count_mean": 2.4086021505376345,
+        "count_max": 3,
+        "count_over_seeded": 0,
+        "area_mean": 117000.86021505376,
+        "area_final_over_initial": 0.41515137791263784
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 3,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 0.45161290322580644,
+          "3": 1.0
+        },
+        "survival_min": 0.45161290322580644,
+        "disappearances": 1,
+        "reappearances": 0,
+        "count_mean": 2.4516129032258065,
+        "count_max": 3,
+        "count_over_seeded": 0,
+        "area_mean": 143167.50537634408,
+        "area_final_over_initial": 0.584825977672607
+      }
+    },
+    "suturePulling_video_48": {
+      "seed_frame": 15360,
+      "n_seeded": 2,
+      "real": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 161735.33333333334,
+        "area_final_over_initial": 0.48885781615152196
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 198337.79569892472,
+        "area_final_over_initial": 0.8359669107940823
+      }
+    },
+    "suturePulling_video_44": {
+      "seed_frame": 5040,
+      "n_seeded": 2,
+      "real": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.23655913978494625,
+        "survival": {
+          "1": 0.7419354838709677,
+          "2": 0.44086021505376344
+        },
+        "survival_min": 0.44086021505376344,
+        "disappearances": 3,
+        "reappearances": 1,
+        "count_mean": 1.1827956989247312,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 153411.01075268816,
+        "area_final_over_initial": 0.0
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 200702.49462365592,
+        "area_final_over_initial": 0.585537449304117
+      }
+    },
+    "needlePuncture_video_50": {
+      "seed_frame": 5340,
+      "n_seeded": 3,
+      "real": {
+        "frames": 93,
+        "n_seeded": 3,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 3.0,
+        "count_max": 3,
+        "count_over_seeded": 0,
+        "area_mean": 210724.66666666666,
+        "area_final_over_initial": 1.2222189898519735
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 3,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0,
+          "3": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 3.0,
+        "count_max": 3,
+        "count_over_seeded": 0,
+        "area_mean": 189264.4623655914,
+        "area_final_over_initial": 0.8844201370201749
+      }
+    },
+    "needlePuncture_video_45": {
+      "seed_frame": 6060,
+      "n_seeded": 2,
+      "real": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 153417.93548387097,
+        "area_final_over_initial": 1.347873258825451
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 155076.47311827957,
+        "area_final_over_initial": 0.8590669404325812
+      }
+    },
+    "needlePuncture_video_49": {
+      "seed_frame": 26220,
+      "n_seeded": 2,
+      "real": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 172108.97849462365,
+        "area_final_over_initial": 1.0902958140789962
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 197944.8817204301,
+        "area_final_over_initial": 1.4176195455414264
+      }
+    },
+    "needlePuncture_video_47": {
+      "seed_frame": 13800,
+      "n_seeded": 2,
+      "real": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 171840.50537634408,
+        "area_final_over_initial": 0.7995101041028781
+      },
+      "generated": {
+        "frames": 93,
+        "n_seeded": 2,
+        "empty_rate": 0.0,
+        "survival": {
+          "1": 1.0,
+          "2": 1.0
+        },
+        "survival_min": 1.0,
+        "disappearances": 0,
+        "reappearances": 0,
+        "count_mean": 2.0,
+        "count_max": 2,
+        "count_over_seeded": 0,
+        "area_mean": 165740.32258064515,
+        "area_final_over_initial": 0.7696570728720147
+      }
+    }
+  }
+}

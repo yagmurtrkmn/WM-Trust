@@ -1,0 +1,1465 @@
+{
+  "split": "dev",
+  "detector": "sam3",
+  "frames": 30,
+  "min_area_frac": 0.0001,
+  "concepts": {
+    "robotic surgical instrument": {
+      "classes": [
+        1,
+        2,
+        3
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 30,
+          "tn": 0
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "NO DETECTIONS",
+      "gt_positive_frames": 30
+    },
+    "curved surgical needle": {
+      "classes": [
+        4
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "gt-absent",
+      "gt_positive_frames": 0
+    },
+    "suture thread": {
+      "classes": [
+        5
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "gt-absent",
+      "gt_positive_frames": 0
+    },
+    "suction irrigator": {
+      "classes": [
+        6
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "gt-absent",
+      "gt_positive_frames": 0
+    },
+    "needle driver": {
+      "classes": [
+        7
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": NaN,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 30
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "gt-absent",
+      "gt_positive_frames": 0
+    },
+    "surgical clip": {
+      "classes": [
+        8
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "tp": 12,
+          "fp": 3,
+          "fn": 0,
+          "tn": 15
+        },
+        {
+          "threshold": 0.1,
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1": 0.9166666666666666,
+          "tp": 11,
+          "fp": 1,
+          "fn": 1,
+          "tn": 17
+        },
+        {
+          "threshold": 0.15,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "tp": 9,
+          "fp": 0,
+          "fn": 3,
+          "tn": 18
+        },
+        {
+          "threshold": 0.2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 8,
+          "fp": 0,
+          "fn": 4,
+          "tn": 18
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "tp": 8,
+          "fp": 0,
+          "fn": 4,
+          "tn": 18
+        },
+        {
+          "threshold": 0.3,
+          "precision": 1.0,
+          "recall": 0.5833333333333334,
+          "f1": 0.7368421052631579,
+          "tp": 7,
+          "fp": 0,
+          "fn": 5,
+          "tn": 18
+        },
+        {
+          "threshold": 0.35,
+          "precision": 1.0,
+          "recall": 0.4166666666666667,
+          "f1": 0.5882352941176471,
+          "tp": 5,
+          "fp": 0,
+          "fn": 7,
+          "tn": 18
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "tp": 4,
+          "fp": 0,
+          "fn": 8,
+          "tn": 18
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857142857142857,
+          "tp": 2,
+          "fp": 0,
+          "fn": 10,
+          "tn": 18
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": 1.0,
+          "recall": 0.08333333333333333,
+          "f1": 0.15384615384615385,
+          "tp": 1,
+          "fp": 0,
+          "fn": 11,
+          "tn": 18
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": 1.0,
+          "recall": 0.08333333333333333,
+          "f1": 0.15384615384615385,
+          "tp": 1,
+          "fp": 0,
+          "fn": 11,
+          "tn": 18
+        },
+        {
+          "threshold": 0.6,
+          "precision": 1.0,
+          "recall": 0.08333333333333333,
+          "f1": 0.15384615384615385,
+          "tp": 1,
+          "fp": 0,
+          "fn": 11,
+          "tn": 18
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        }
+      ],
+      "best_f1": {
+        "threshold": 0.1,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1,
+        "tn": 17
+      },
+      "iou_at_0.5": 0.0,
+      "op_high_precision": {
+        "threshold": 0.15,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "tp": 9,
+        "fp": 0,
+        "fn": 3,
+        "tn": 18
+      },
+      "op_high_recall": {
+        "threshold": 0.05,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889,
+        "tp": 12,
+        "fp": 3,
+        "fn": 0,
+        "tn": 15
+      },
+      "usable_for_claims": true,
+      "no_result_reason": null,
+      "gt_positive_frames": 12
+    },
+    "catheter": {
+      "classes": [
+        9
+      ],
+      "curve": [
+        {
+          "threshold": 0.05,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.1,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.15,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.2,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.25,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.3,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.35,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.39999999999999997,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.44999999999999996,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.49999999999999994,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.5499999999999999,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.6,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.65,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.7,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.75,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.7999999999999999,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.85,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.9,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        },
+        {
+          "threshold": 0.95,
+          "precision": NaN,
+          "recall": 0.0,
+          "f1": NaN,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 18
+        }
+      ],
+      "best_f1": null,
+      "iou_at_0.5": null,
+      "op_high_precision": null,
+      "op_high_recall": null,
+      "usable_for_claims": false,
+      "no_result_reason": "NO DETECTIONS",
+      "gt_positive_frames": 12
+    }
+  }
+}

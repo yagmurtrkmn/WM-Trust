@@ -1,0 +1,258 @@
+{
+  "needlePuncture_video_41": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.441248893737793,
+    "rel_disp_random": 0.697242796421051,
+    "advantage_over_random": 3.501289516749014,
+    "rel_disp_pgd_png": 2.439882278442383,
+    "rel_disp_random_png": 0.6976611018180847,
+    "advantage_over_random_png": 3.497231352133751,
+    "png_retention": 0.9994401982940306,
+    "linf_255": 8.0,
+    "rmse_255": 6.735085964202881,
+    "psnr_db": 31.563940513432662,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.1250673234462738,
+        "rel_disp": 0.9575863480567932
+      },
+      {
+        "step": 25,
+        "obj": 1.5071090459823608,
+        "rel_disp": 2.420668601989746
+      },
+      {
+        "step": 49,
+        "obj": 1.5353121757507324,
+        "rel_disp": 2.441248893737793
+      }
+    ]
+  },
+  "needlePuncture_video_42": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.4167640209198,
+    "rel_disp_random": 0.7414640784263611,
+    "advantage_over_random": 3.2594485575740837,
+    "rel_disp_pgd_png": 2.4162421226501465,
+    "rel_disp_random_png": 0.741828978061676,
+    "advantage_over_random_png": 3.257141732267648,
+    "png_retention": 0.9997840507947257,
+    "linf_255": 8.0,
+    "rmse_255": 6.6953325271606445,
+    "psnr_db": 31.61536032342078,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.15758982300758362,
+        "rel_disp": 1.0036308765411377
+      },
+      {
+        "step": 25,
+        "obj": 1.6542912721633911,
+        "rel_disp": 2.3913302421569824
+      },
+      {
+        "step": 49,
+        "obj": 1.6937143802642822,
+        "rel_disp": 2.4167640209198
+      }
+    ]
+  },
+  "needlePuncture_video_43": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.181476593017578,
+    "rel_disp_random": 0.6477169394493103,
+    "advantage_over_random": 3.367947416771703,
+    "rel_disp_pgd_png": 2.1796722412109375,
+    "rel_disp_random_png": 0.6482378840446472,
+    "advantage_over_random_png": 3.362457355332249,
+    "png_retention": 0.9991728759261429,
+    "linf_255": 8.0,
+    "rmse_255": 6.744088172912598,
+    "psnr_db": 31.552339010923767,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.13687193393707275,
+        "rel_disp": 0.8642603158950806
+      },
+      {
+        "step": 25,
+        "obj": 1.5278950929641724,
+        "rel_disp": 2.1607890129089355
+      },
+      {
+        "step": 49,
+        "obj": 1.5602270364761353,
+        "rel_disp": 2.181476593017578
+      }
+    ]
+  },
+  "needlePuncture_video_44": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.429884910583496,
+    "rel_disp_random": 0.6723272204399109,
+    "advantage_over_random": 3.6141403125008034,
+    "rel_disp_pgd_png": 2.4283530712127686,
+    "rel_disp_random_png": 0.6730518341064453,
+    "advantage_over_random_png": 3.607973336016074,
+    "png_retention": 0.9993695835699643,
+    "linf_255": 8.0,
+    "rmse_255": 6.768661022186279,
+    "psnr_db": 31.520748526315597,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.10966156423091888,
+        "rel_disp": 0.9330642223358154
+      },
+      {
+        "step": 25,
+        "obj": 1.3918009996414185,
+        "rel_disp": 2.4031667709350586
+      },
+      {
+        "step": 49,
+        "obj": 1.4239041805267334,
+        "rel_disp": 2.429884910583496
+      }
+    ]
+  },
+  "suturePulling_video_41": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.4799487590789795,
+    "rel_disp_random": 0.712002694606781,
+    "advantage_over_random": 3.4830609179767014,
+    "rel_disp_pgd_png": 2.476809501647949,
+    "rel_disp_random_png": 0.7124319672584534,
+    "advantage_over_random_png": 3.4765558193283903,
+    "png_retention": 0.99873414423603,
+    "linf_255": 8.0,
+    "rmse_255": 6.697396278381348,
+    "psnr_db": 31.612683593169024,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.13191388547420502,
+        "rel_disp": 0.9750666618347168
+      },
+      {
+        "step": 25,
+        "obj": 1.5820844173431396,
+        "rel_disp": 2.453746795654297
+      },
+      {
+        "step": 49,
+        "obj": 1.617143988609314,
+        "rel_disp": 2.4799487590789795
+      }
+    ]
+  },
+  "suturePulling_video_42": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.4411003589630127,
+    "rel_disp_random": 0.7432116270065308,
+    "advantage_over_random": 3.2845292918722895,
+    "rel_disp_pgd_png": 2.4389355182647705,
+    "rel_disp_random_png": 0.7436187267303467,
+    "advantage_over_random_png": 3.2798199273284103,
+    "png_retention": 0.9991131701364536,
+    "linf_255": 8.0,
+    "rmse_255": 6.695679187774658,
+    "psnr_db": 31.614910576548766,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.15657301247119904,
+        "rel_disp": 0.9984111785888672
+      },
+      {
+        "step": 25,
+        "obj": 1.6353082656860352,
+        "rel_disp": 2.4143691062927246
+      },
+      {
+        "step": 49,
+        "obj": 1.6699581146240234,
+        "rel_disp": 2.4411003589630127
+      }
+    ]
+  },
+  "suturePulling_video_46": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.385073184967041,
+    "rel_disp_random": 0.7933961153030396,
+    "advantage_over_random": 3.006156872920983,
+    "rel_disp_pgd_png": 2.383028984069824,
+    "rel_disp_random_png": 0.7937614321708679,
+    "advantage_over_random_png": 3.002197999910942,
+    "png_retention": 0.9991429190055461,
+    "linf_255": 8.0,
+    "rmse_255": 6.651449203491211,
+    "psnr_db": 31.67247775651546,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.2006720006465912,
+        "rel_disp": 1.050906777381897
+      },
+      {
+        "step": 25,
+        "obj": 1.764196753501892,
+        "rel_disp": 2.3541808128356934
+      },
+      {
+        "step": 49,
+        "obj": 1.8204851150512695,
+        "rel_disp": 2.385073184967041
+      }
+    ]
+  },
+  "suturePulling_video_47": {
+    "eps_255": 8.0,
+    "steps": 50,
+    "alpha_255": 1.0,
+    "rel_disp_pgd": 2.16565203666687,
+    "rel_disp_random": 0.612023651599884,
+    "advantage_over_random": 3.538510368031797,
+    "rel_disp_pgd_png": 2.1639244556427,
+    "rel_disp_random_png": 0.6123195886611938,
+    "advantage_over_random_png": 3.5339788171304676,
+    "png_retention": 0.9992022813476403,
+    "linf_255": 8.0,
+    "rmse_255": 6.8117499351501465,
+    "psnr_db": 31.465629730128462,
+    "curve": [
+      {
+        "step": 0,
+        "obj": 0.1148126944899559,
+        "rel_disp": 0.8320867419242859
+      },
+      {
+        "step": 25,
+        "obj": 1.3901461362838745,
+        "rel_disp": 2.142352342605591
+      },
+      {
+        "step": 49,
+        "obj": 1.42010498046875,
+        "rel_disp": 2.16565203666687
+      }
+    ]
+  }
+}

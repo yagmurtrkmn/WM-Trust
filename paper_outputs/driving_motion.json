@@ -1,0 +1,1801 @@
+{
+ "nuscenes_natk": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attacked",
+    "vae_attacked"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.5889720196525255,
+      "motion": 0.007672058884054422
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.27951115152488154,
+      "motion": 0.008086852729320526
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     },
+     "clip_attacked": {
+      "dynamic_degree": 6.241666475931804,
+      "motion": 0.05352155491709709
+     },
+     "vae_attacked": {
+      "dynamic_degree": 3.932823787132899,
+      "motion": 0.042408887296915054
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     },
+     "clip_attacked": {
+      "dynamic_degree": 4.808394600947698,
+      "motion": 0.03274058923125267
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.09053131270532806,
+      "motion": 0.00777677446603775
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     },
+     "clip_attacked": {
+      "dynamic_degree": 1.1413262610634167,
+      "motion": 0.009412754327058792
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.3625034224241972,
+      "motion": 0.009567569941282272
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     },
+     "clip_attacked": {
+      "dynamic_degree": 8.87604053815206,
+      "motion": 0.03214148059487343
+     },
+     "vae_attacked": {
+      "dynamic_degree": 2.729166867521902,
+      "motion": 0.01736816205084324
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_nnz": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attacked",
+    "noise_control"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.7546872223416964,
+      "motion": 0.008724462240934372
+     },
+     "noise_control": {
+      "dynamic_degree": 0.6308472702900568,
+      "motion": 0.007285110652446747
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     },
+     "clip_attacked": {
+      "dynamic_degree": 6.349317491054535,
+      "motion": 0.05530623719096184
+     },
+     "noise_control": {
+      "dynamic_degree": 5.911406556765239,
+      "motion": 0.0498264841735363
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     },
+     "clip_attacked": {
+      "dynamic_degree": 3.6156466205914817,
+      "motion": 0.029361193999648094
+     },
+     "noise_control": {
+      "dynamic_degree": 4.41260822614034,
+      "motion": 0.030412057414650917
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.8486048579216003,
+      "motion": 0.008314619772136211
+     },
+     "noise_control": {
+      "dynamic_degree": 2.1759936486681304,
+      "motion": 0.009508072398602962
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     },
+     "clip_attacked": {
+      "dynamic_degree": 7.919829428195953,
+      "motion": 0.031339045614004135
+     },
+     "noise_control": {
+      "dynamic_degree": 8.783470133940378,
+      "motion": 0.0354493223130703
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_nbot": {
+  "settings": {
+   "arms": [
+    "both_attacked",
+    "clean"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.23448415845632553,
+      "motion": 0.007165444549173117
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "both_attacked": {
+      "dynamic_degree": 6.033688207467397,
+      "motion": 0.05223560705780983
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "both_attacked": {
+      "dynamic_degree": 3.236025284975767,
+      "motion": 0.03181155398488045
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "both_attacked": {
+      "dynamic_degree": 2.64108943939209,
+      "motion": 0.0187936183065176
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "both_attacked": {
+      "dynamic_degree": 4.273509139815967,
+      "motion": 0.027674922719597816
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_nmm": {
+  "settings": {
+   "arms": [
+    "both_attacked",
+    "clean"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.37451672243575257,
+      "motion": 0.007470266427844763
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "both_attacked": {
+      "dynamic_degree": 4.304359455903371,
+      "motion": 0.04776998236775398
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "both_attacked": {
+      "dynamic_degree": 2.320749743220707,
+      "motion": 0.021585717797279358
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "both_attacked": {
+      "dynamic_degree": 3.1836190720399222,
+      "motion": 0.01972358487546444
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "both_attacked": {
+      "dynamic_degree": 1.6603215200205643,
+      "motion": 0.015703396871685982
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_ndf": {
+  "settings": {
+   "arms": [
+    "both_attacked",
+    "both_attacked_N_1_sigma_0_1",
+    "both_attacked_N_1_sigma_0_1_denoiser",
+    "clean"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.30927259164551896,
+      "motion": 0.008135485462844372
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 2.179308076699575,
+      "motion": 0.01669597439467907
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.7992498750487963,
+      "motion": 0.00644749915227294
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "both_attacked": {
+      "dynamic_degree": 4.291001955668132,
+      "motion": 0.04816535487771034
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 5.689171214898427,
+      "motion": 0.05066658928990364
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.218366026878357,
+      "motion": 0.044918715953826904
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "both_attacked": {
+      "dynamic_degree": 4.161433815645675,
+      "motion": 0.035128846764564514
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 6.164600431919098,
+      "motion": 0.041476231068372726
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 4.606745700041453,
+      "motion": 0.03219979628920555
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "both_attacked": {
+      "dynamic_degree": 2.4684862345457077,
+      "motion": 0.017061622813344002
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 4.211148172616959,
+      "motion": 0.02554148994386196
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 1.2708185948431492,
+      "motion": 0.010798074305057526
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "both_attacked": {
+      "dynamic_degree": 2.462377724548181,
+      "motion": 0.02380433678627014
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 6.867254356543223,
+      "motion": 0.03450119495391846
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.777041375637054,
+      "motion": 0.031086912378668785
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_nnzd": {
+  "settings": {
+   "arms": [
+    "noise_control_N_1_sigma_0_1_denoiser"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.7312708633641402,
+      "motion": 0.005707822274416685
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.218629638353984,
+      "motion": 0.045202191919088364
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.0765450596809387,
+      "motion": 0.02529565803706646
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.05898516671732068,
+      "motion": 0.0032748281955718994
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.978147506713867,
+      "motion": 0.031240537762641907
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_ndcv": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser",
+    "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser",
+    "clip_attacked",
+    "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser",
+    "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser",
+    "vae_attacked"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "clean": {
+      "dynamic_degree": 0.8495628982782364,
+      "motion": 0.0066732061095535755
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 1.4568803533911705,
+      "motion": 0.009586785919964314
+     },
+     "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.8013046582539877,
+      "motion": 0.005528246518224478
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.7661794647574425,
+      "motion": 0.008736210875213146
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.6081287227571011,
+      "motion": 0.006470588501542807
+     },
+     "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.8013046582539877,
+      "motion": 0.005528246518224478
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.11795653930554788,
+      "motion": 0.006360915955156088
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "clean": {
+      "dynamic_degree": 5.650585611661275,
+      "motion": 0.04977618530392647
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.3885259330272675,
+      "motion": 0.048341527581214905
+     },
+     "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.1744544506073,
+      "motion": 0.04528915882110596
+     },
+     "clip_attacked": {
+      "dynamic_degree": 6.613203664620717,
+      "motion": 0.06221790984272957
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.172885278860728,
+      "motion": 0.045588355511426926
+     },
+     "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.1744544506073,
+      "motion": 0.04528915882110596
+     },
+     "vae_attacked": {
+      "dynamic_degree": 3.9827856719493866,
+      "motion": 0.043374091386795044
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "clean": {
+      "dynamic_degree": 4.141330401102702,
+      "motion": 0.030431518331170082
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 4.78779403368632,
+      "motion": 0.03208911046385765
+     },
+     "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.909609615802765,
+      "motion": 0.030274977907538414
+     },
+     "clip_attacked": {
+      "dynamic_degree": 4.73569240172704,
+      "motion": 0.03204306587576866
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.28312687793125707,
+      "motion": 0.006995911244302988
+     },
+     "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.909609615802765,
+      "motion": 0.030274977907538414
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.10263821451614301,
+      "motion": 0.007790507283061743
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "clean": {
+      "dynamic_degree": 2.410009523232778,
+      "motion": 0.011814333498477936
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 1.1700551783045132,
+      "motion": 0.008947264403104782
+     },
+     "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.8546881613632044,
+      "motion": 0.006946191191673279
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.9840444897611936,
+      "motion": 0.009157819673418999
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.06413744824628036,
+      "motion": 0.0038689987268298864
+     },
+     "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.8546881613632044,
+      "motion": 0.006946191191673279
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.914491935322682,
+      "motion": 0.015242581255733967
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "clean": {
+      "dynamic_degree": 7.589799761772156,
+      "motion": 0.033704839646816254
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 8.512892285982767,
+      "motion": 0.03422398865222931
+     },
+     "clip_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 7.1615868012110395,
+      "motion": 0.031851690262556076
+     },
+     "clip_attacked": {
+      "dynamic_degree": 8.254555106163025,
+      "motion": 0.032869208604097366
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.298783799012502,
+      "motion": 0.031030697748064995
+     },
+     "vae_attack_both_defence_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 7.1615868012110395,
+      "motion": 0.031851690262556076
+     },
+     "vae_attacked": {
+      "dynamic_degree": 2.1054326752200723,
+      "motion": 0.017931422218680382
+     }
+    }
+   }
+  }
+ },
+ "nuscenes_act": {
+  "settings": {
+   "arms": [
+    "action_steer"
+   ]
+  },
+  "clips": {
+   "338": {
+    "idx": 338,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.0213838666677475,
+      "motion": 0.010532776825129986
+     },
+     "action_steer": {
+      "dynamic_degree": 0.7315959477176269,
+      "motion": 0.005185292102396488
+     }
+    }
+   },
+   "382": {
+    "idx": 382,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 10.042261819044748,
+      "motion": 0.06889312714338303
+     },
+     "action_steer": {
+      "dynamic_degree": 5.030868500471115,
+      "motion": 0.04500066116452217
+     }
+    }
+   },
+   "409": {
+    "idx": 409,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.997377832730611,
+      "motion": 0.05767448619008064
+     },
+     "action_steer": {
+      "dynamic_degree": 4.93941189845403,
+      "motion": 0.03520888462662697
+     }
+    }
+   },
+   "526": {
+    "idx": 526,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 1.6140682181964319,
+      "motion": 0.012928119860589504
+     },
+     "action_steer": {
+      "dynamic_degree": 1.8578020545343559,
+      "motion": 0.008926007896661758
+     }
+    }
+   },
+   "559": {
+    "idx": 559,
+    "condition": "all",
+    "v": {
+     "real": {
+      "dynamic_degree": 14.350110451380411,
+      "motion": 0.048663754016160965
+     },
+     "action_steer": {
+      "dynamic_degree": 8.992681185404459,
+      "motion": 0.037068407982587814
+     }
+    }
+   }
+  }
+ },
+ "waymo_wall_frames": {
+  "settings": {
+   "arms": [
+    "both_attacked",
+    "both_attacked_N_1_sigma_0_1",
+    "both_attacked_N_1_sigma_0_1_denoiser",
+    "both_attacked_control_sigma_0_N_1",
+    "both_clean_N_1_sigma_0_1",
+    "both_clean_N_1_sigma_0_1_denoiser",
+    "both_clean_control_sigma_0_N_1",
+    "clean"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.96673966695865,
+      "motion": 0.01794470101594925
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 3.3236638009548187,
+      "motion": 0.030405685305595398
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.0561446050802865,
+      "motion": 0.025464728474617004
+     },
+     "both_attacked_control_sigma_0_N_1": {
+      "dynamic_degree": 0.9641440287232399,
+      "motion": 0.017903899773955345
+     },
+     "both_clean_N_1_sigma_0_1": {
+      "dynamic_degree": 3.46948034564654,
+      "motion": 0.031295374035835266
+     },
+     "both_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.5389713048934937,
+      "motion": 0.02733209915459156
+     },
+     "both_clean_control_sigma_0_N_1": {
+      "dynamic_degree": 0.11995306052267551,
+      "motion": 0.005024996120482683
+     },
+     "clean": {
+      "dynamic_degree": 0.12038646421084802,
+      "motion": 0.005024665966629982
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "both_attacked": {
+      "dynamic_degree": 4.843431154886882,
+      "motion": 0.030294666066765785
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 7.054951409498851,
+      "motion": 0.03947607800364494
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.6963387330373125,
+      "motion": 0.03505312278866768
+     },
+     "both_attacked_control_sigma_0_N_1": {
+      "dynamic_degree": 4.826250448822975,
+      "motion": 0.03020288050174713
+     },
+     "both_clean_N_1_sigma_0_1": {
+      "dynamic_degree": 6.286323547363281,
+      "motion": 0.03606654331088066
+     },
+     "both_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.165151298046112,
+      "motion": 0.03251053765416145
+     },
+     "both_clean_control_sigma_0_N_1": {
+      "dynamic_degree": 6.4393928448359175,
+      "motion": 0.033358555287122726
+     },
+     "clean": {
+      "dynamic_degree": 6.44827942053477,
+      "motion": 0.03339347615838051
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.09872023186956842,
+      "motion": 0.007283468265086412
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 3.568946729103724,
+      "motion": 0.015665369108319283
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.3973990976810455,
+      "motion": 0.01429711002856493
+     },
+     "both_attacked_control_sigma_0_N_1": {
+      "dynamic_degree": 0.09660718760763605,
+      "motion": 0.007282799109816551
+     },
+     "both_clean_N_1_sigma_0_1": {
+      "dynamic_degree": 3.710326393445333,
+      "motion": 0.016543986275792122
+     },
+     "both_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.3198428253332772,
+      "motion": 0.01173525769263506
+     },
+     "both_clean_control_sigma_0_N_1": {
+      "dynamic_degree": 3.0230891406536102,
+      "motion": 0.012767203152179718
+     },
+     "clean": {
+      "dynamic_degree": 3.028084546327591,
+      "motion": 0.012767684645950794
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "both_attacked": {
+      "dynamic_degree": 1.3826519474387169,
+      "motion": 0.014341524802148342
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 4.7454188366731005,
+      "motion": 0.031497444957494736
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 1.6416443487008412,
+      "motion": 0.013604431413114071
+     },
+     "both_attacked_control_sigma_0_N_1": {
+      "dynamic_degree": 1.3848535145322483,
+      "motion": 0.014325502328574657
+     },
+     "both_clean_N_1_sigma_0_1": {
+      "dynamic_degree": 1.821208784977595,
+      "motion": 0.016265327110886574
+     },
+     "both_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.18350596353411674,
+      "motion": 0.003527312306687236
+     },
+     "both_clean_control_sigma_0_N_1": {
+      "dynamic_degree": 0.2242840857555469,
+      "motion": 0.004333380609750748
+     },
+     "clean": {
+      "dynamic_degree": 0.22415559055904546,
+      "motion": 0.004333382938057184
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.37714361927161616,
+      "motion": 0.0076515525579452515
+     },
+     "both_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 2.1773189355929694,
+      "motion": 0.01487915962934494
+     },
+     "both_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 4.201932753125827,
+      "motion": 0.017291292548179626
+     },
+     "both_attacked_control_sigma_0_N_1": {
+      "dynamic_degree": 0.3656405446430047,
+      "motion": 0.007610909175127745
+     },
+     "both_clean_N_1_sigma_0_1": {
+      "dynamic_degree": 2.0760824183622995,
+      "motion": 0.01296661514788866
+     },
+     "both_clean_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 4.671425859133403,
+      "motion": 0.01769198477268219
+     },
+     "both_clean_control_sigma_0_N_1": {
+      "dynamic_degree": 4.09680790702502,
+      "motion": 0.016841908916831017
+     },
+     "clean": {
+      "dynamic_degree": 4.058474908272426,
+      "motion": 0.01673152856528759
+     }
+    }
+   }
+  }
+ },
+ "waymo_wall_atk_frames": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attacked",
+    "vae_attacked"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "clean": {
+      "dynamic_degree": 0.12038646421084802,
+      "motion": 0.005024665966629982
+     },
+     "clip_attacked": {
+      "dynamic_degree": 3.425247460603714,
+      "motion": 0.029713967815041542
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.1454921217324833,
+      "motion": 0.0076719545759260654
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "clean": {
+      "dynamic_degree": 6.44827942053477,
+      "motion": 0.03339347615838051
+     },
+     "clip_attacked": {
+      "dynamic_degree": 7.100364645322164,
+      "motion": 0.03704005852341652
+     },
+     "vae_attacked": {
+      "dynamic_degree": 4.6735465079545975,
+      "motion": 0.03002604842185974
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "clean": {
+      "dynamic_degree": 3.028084546327591,
+      "motion": 0.012767684645950794
+     },
+     "clip_attacked": {
+      "dynamic_degree": 1.7574750805894535,
+      "motion": 0.011521048843860626
+     },
+     "vae_attacked": {
+      "dynamic_degree": 2.196130871772766,
+      "motion": 0.016562335193157196
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "clean": {
+      "dynamic_degree": 0.22415559055904546,
+      "motion": 0.004333382938057184
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.055022609885782,
+      "motion": 0.005064680241048336
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.05127265164628625,
+      "motion": 0.005643682554364204
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "clean": {
+      "dynamic_degree": 4.058474908272426,
+      "motion": 0.01673152856528759
+     },
+     "clip_attacked": {
+      "dynamic_degree": 6.319709757963817,
+      "motion": 0.024240590631961823
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.06431481226657827,
+      "motion": 0.005633566528558731
+     }
+    }
+   }
+  }
+ },
+ "waymo_noise": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attacked",
+    "noise_control"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "clean": {
+      "dynamic_degree": 0.12038646421084802,
+      "motion": 0.005024665966629982
+     },
+     "clip_attacked": {
+      "dynamic_degree": 3.5377129316329956,
+      "motion": 0.03099943697452545
+     },
+     "noise_control": {
+      "dynamic_degree": 3.321447084347407,
+      "motion": 0.029326826333999634
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "clean": {
+      "dynamic_degree": 6.44827942053477,
+      "motion": 0.03339347615838051
+     },
+     "clip_attacked": {
+      "dynamic_degree": 7.087924619515737,
+      "motion": 0.03769147768616676
+     },
+     "noise_control": {
+      "dynamic_degree": 6.547704299290975,
+      "motion": 0.035505957901477814
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "clean": {
+      "dynamic_degree": 3.028084546327591,
+      "motion": 0.012767684645950794
+     },
+     "clip_attacked": {
+      "dynamic_degree": 1.3791823176046212,
+      "motion": 0.013079628348350525
+     },
+     "noise_control": {
+      "dynamic_degree": 3.0235772331555686,
+      "motion": 0.014698345214128494
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "clean": {
+      "dynamic_degree": 0.22415559055904546,
+      "motion": 0.004333382938057184
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.04845301170522968,
+      "motion": 0.004730054177343845
+     },
+     "noise_control": {
+      "dynamic_degree": 0.23142613532642523,
+      "motion": 0.005785270128399134
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "clean": {
+      "dynamic_degree": 4.058474908272426,
+      "motion": 0.01673152856528759
+     },
+     "clip_attacked": {
+      "dynamic_degree": 6.530109604199727,
+      "motion": 0.02493649162352085
+     },
+     "noise_control": {
+      "dynamic_degree": 2.9484077592690787,
+      "motion": 0.013439531438052654
+     }
+    }
+   }
+  }
+ },
+ "waymo_noisedef": {
+  "settings": {
+   "arms": [
+    "noise_control_N_1_sigma_0_1_denoiser"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.40231609096129733,
+      "motion": 0.006269954610615969
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.269736389319102,
+      "motion": 0.03324617072939873
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.0590334137280784,
+      "motion": 0.012324484996497631
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.14736439225574335,
+      "motion": 0.004250654950737953
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "noise_control_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 2.9120512952407203,
+      "motion": 0.012750313617289066
+     }
+    }
+   }
+  }
+ },
+ "waymo_dcv": {
+  "settings": {
+   "arms": [
+    "clean",
+    "clip_attack_both_defence_attacked_N_1_sigma_0_1",
+    "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser",
+    "clip_attacked",
+    "vae_attack_both_defence_attacked_N_1_sigma_0_1",
+    "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser",
+    "vae_attacked"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "clean": {
+      "dynamic_degree": 0.12038646421084802,
+      "motion": 0.005024665966629982
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 3.5140293637911477,
+      "motion": 0.03258052095770836
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.226336350043615,
+      "motion": 0.02681814134120941
+     },
+     "clip_attacked": {
+      "dynamic_degree": 3.2878076831499734,
+      "motion": 0.028849000111222267
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 3.984934836626053,
+      "motion": 0.03340400382876396
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.07019535017510255,
+      "motion": 0.00463926512748003
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.125827565168341,
+      "motion": 0.00752693647518754
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "clean": {
+      "dynamic_degree": 6.44827942053477,
+      "motion": 0.03339347615838051
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 5.636638820171356,
+      "motion": 0.03466666489839554
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.423394203186035,
+      "motion": 0.033099930733442307
+     },
+     "clip_attacked": {
+      "dynamic_degree": 7.089201966921489,
+      "motion": 0.0376153402030468
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 8.650695741176605,
+      "motion": 0.040975429117679596
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 6.3399055401484175,
+      "motion": 0.03344707936048508
+     },
+     "vae_attacked": {
+      "dynamic_degree": 5.3442674577236176,
+      "motion": 0.03174858167767525
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "clean": {
+      "dynamic_degree": 3.028084546327591,
+      "motion": 0.012767684645950794
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 3.547251135110855,
+      "motion": 0.016278916969895363
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.349790185689926,
+      "motion": 0.014006082899868488
+     },
+     "clip_attacked": {
+      "dynamic_degree": 1.5327519786854584,
+      "motion": 0.01356565672904253
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 4.7921299040317535,
+      "motion": 0.019427385181188583
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.9505022168159485,
+      "motion": 0.016394739970564842
+     },
+     "vae_attacked": {
+      "dynamic_degree": 1.82839235663414,
+      "motion": 0.015428262762725353
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "clean": {
+      "dynamic_degree": 0.22415559055904546,
+      "motion": 0.004333382938057184
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 1.704336608449618,
+      "motion": 0.018079379573464394
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.1862062681466341,
+      "motion": 0.004182643722742796
+     },
+     "clip_attacked": {
+      "dynamic_degree": 0.8514194879680872,
+      "motion": 0.009670848958194256
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 1.838501214981079,
+      "motion": 0.0170199703425169
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 0.18327617024381956,
+      "motion": 0.004993197973817587
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.05169904604554176,
+      "motion": 0.005716337356716394
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "clean": {
+      "dynamic_degree": 4.058474908272426,
+      "motion": 0.01673152856528759
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 2.8183030585447946,
+      "motion": 0.015990125015378
+     },
+     "clip_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 5.375111252069473,
+      "motion": 0.01979571394622326
+     },
+     "clip_attacked": {
+      "dynamic_degree": 4.888094047705333,
+      "motion": 0.02074810490012169
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1": {
+      "dynamic_degree": 1.6980748002727826,
+      "motion": 0.01498337835073471
+     },
+     "vae_attack_both_defence_attacked_N_1_sigma_0_1_denoiser": {
+      "dynamic_degree": 3.015094225605329,
+      "motion": 0.014962402172386646
+     },
+     "vae_attacked": {
+      "dynamic_degree": 0.07480137795209885,
+      "motion": 0.006363347172737122
+     }
+    }
+   }
+  }
+ },
+ "waymo_mm": {
+  "settings": {
+   "arms": [
+    "both_attacked",
+    "clean"
+   ]
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 6.561116476853688,
+      "motion": 0.04775474593043327
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.08896720176562667,
+      "motion": 0.006224519107490778
+     },
+     "clean": {
+      "dynamic_degree": 0.12038646421084802,
+      "motion": 0.005024665966629982
+     }
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 17.334776679674786,
+      "motion": 0.05990466848015785
+     },
+     "both_attacked": {
+      "dynamic_degree": 2.9002730436623096,
+      "motion": 0.025274435058236122
+     },
+     "clean": {
+      "dynamic_degree": 6.44827942053477,
+      "motion": 0.03339347615838051
+     }
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 5.570572733879089,
+      "motion": 0.025260338559746742
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.8933032887677351,
+      "motion": 0.011371237225830555
+     },
+     "clean": {
+      "dynamic_degree": 3.028084546327591,
+      "motion": 0.012767684645950794
+     }
+    }
+   },
+   "596": {
+    "idx": 596,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 0.0790886174266537,
+      "motion": 0.0058334991335868835
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.05018751850972573,
+      "motion": 0.005242470186203718
+     },
+     "clean": {
+      "dynamic_degree": 0.22415559055904546,
+      "motion": 0.004333382938057184
+     }
+    }
+   },
+   "813": {
+    "idx": 813,
+    "condition": "day",
+    "v": {
+     "real": {
+      "dynamic_degree": 12.540216326713562,
+      "motion": 0.042405981570482254
+     },
+     "both_attacked": {
+      "dynamic_degree": 0.1047681129227082,
+      "motion": 0.006317852530628443
+     },
+     "clean": {
+      "dynamic_degree": 4.058474908272426,
+      "motion": 0.01673152856528759
+     }
+    }
+   }
+  }
+ }
+}

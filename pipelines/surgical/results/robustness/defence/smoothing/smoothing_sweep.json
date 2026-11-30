@@ -1,0 +1,340 @@
+{
+  "rows": {
+    "control: sigma 0, N 1 | N 1": {
+      "clean": 0.0,
+      "rand8": 0.7028639391064644,
+      "pgd8": 2.365856021642685,
+      "pgd2": 1.6230634152889252,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.02 | N 1": {
+      "clean": 0.7263524457812309,
+      "rand8": 0.8108666315674782,
+      "pgd8": 1.9566113948822021,
+      "pgd2": 0.900976873934269,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.02 | N 8": {
+      "clean": 0.7164090052247047,
+      "rand8": 0.803659237921238,
+      "pgd8": 1.955073967576027,
+      "pgd2": 0.8929067701101303,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.02 | N 32": {
+      "clean": 0.715439185500145,
+      "rand8": 0.8028486147522926,
+      "pgd8": 1.9566016644239426,
+      "pgd2": 0.8922586515545845,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.05 | N 1": {
+      "clean": 0.9921083599328995,
+      "rand8": 1.0114140585064888,
+      "pgd8": 1.3574086874723434,
+      "pgd2": 1.0275620147585869,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.05 | N 8": {
+      "clean": 0.9791845455765724,
+      "rand8": 0.9994014874100685,
+      "pgd8": 1.3488669097423553,
+      "pgd2": 1.0148925110697746,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.05 | N 32": {
+      "clean": 0.9779326468706131,
+      "rand8": 0.9981396645307541,
+      "pgd8": 1.3479814231395721,
+      "pgd2": 1.0137183964252472,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.1 | N 1": {
+      "clean": 1.2197926342487335,
+      "rand8": 1.2255293875932693,
+      "pgd8": 1.3387122005224228,
+      "pgd2": 1.2309610098600388,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.1 | N 8": {
+      "clean": 1.2050494402647018,
+      "rand8": 1.2111180573701859,
+      "pgd8": 1.3252438455820084,
+      "pgd2": 1.216263324022293,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.1 | N 32": {
+      "clean": 1.2036001831293106,
+      "rand8": 1.2096299976110458,
+      "pgd8": 1.3239808529615402,
+      "pgd2": 1.2148416489362717,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 | N 1": {
+      "clean": 1.5730983316898346,
+      "rand8": 1.5742177367210388,
+      "pgd8": 1.6013190746307373,
+      "pgd2": 1.5757916867733002,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 | N 8": {
+      "clean": 1.556919813156128,
+      "rand8": 1.5581171363592148,
+      "pgd8": 1.585491731762886,
+      "pgd2": 1.5595994591712952,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 | N 32": {
+      "clean": 1.5552275031805038,
+      "rand8": 1.5563986599445343,
+      "pgd8": 1.5838603377342224,
+      "pgd2": 1.5579200088977814,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.02 + denoiser | N 1": {
+      "clean": 0.20372746139764786,
+      "rand8": 0.5808341316878796,
+      "pgd8": 2.088861361145973,
+      "pgd2": 0.5833439379930496,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.02 + denoiser | N 8": {
+      "clean": 0.18305194936692715,
+      "rand8": 0.5726457424461842,
+      "pgd8": 2.085884004831314,
+      "pgd2": 0.5686916932463646,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.02 + denoiser | N 32": {
+      "clean": 0.1805100291967392,
+      "rand8": 0.5717046745121479,
+      "pgd8": 2.089287608861923,
+      "pgd2": 0.5661960430443287,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.05 + denoiser | N 1": {
+      "clean": 0.40322013571858406,
+      "rand8": 0.3733377233147621,
+      "pgd8": 1.3414931893348694,
+      "pgd2": 0.40818140283226967,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.05 + denoiser | N 8": {
+      "clean": 0.3893476277589798,
+      "rand8": 0.3544071428477764,
+      "pgd8": 1.3389582633972168,
+      "pgd2": 0.3944430537521839,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.05 + denoiser | N 32": {
+      "clean": 0.3876538835465908,
+      "rand8": 0.3525177389383316,
+      "pgd8": 1.3375482708215714,
+      "pgd2": 0.39285676926374435,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "sigma 0.1 + denoiser | N 1": {
+      "clean": 0.5644464865326881,
+      "rand8": 0.5535166710615158,
+      "pgd8": 0.6610637828707695,
+      "pgd2": 0.5684458017349243,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "WORKS (attack reduced to defence noise)",
+      "verdict_eot": null
+    },
+    "sigma 0.1 + denoiser | N 8": {
+      "clean": 0.5533614419400692,
+      "rand8": 0.541098315268755,
+      "pgd8": 0.6446717828512192,
+      "pgd2": 0.5571750141680241,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "WORKS (attack reduced to defence noise)",
+      "verdict_eot": null
+    },
+    "sigma 0.1 + denoiser | N 32": {
+      "clean": 0.5519467443227768,
+      "rand8": 0.5394702777266502,
+      "pgd8": 0.6432766690850258,
+      "pgd2": 0.5557288937270641,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "WORKS (attack reduced to defence noise)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 + denoiser | N 1": {
+      "clean": 0.8113639503717422,
+      "rand8": 0.810597375035286,
+      "pgd8": 0.820681519806385,
+      "pgd2": 0.811723880469799,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 + denoiser | N 8": {
+      "clean": 0.8023549243807793,
+      "rand8": 0.8015475645661354,
+      "pgd8": 0.8116917014122009,
+      "pgd2": 0.8026762306690216,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "sigma 0.25 + denoiser | N 32": {
+      "clean": 0.8013220056891441,
+      "rand8": 0.8005242273211479,
+      "pgd8": 0.8106603696942329,
+      "pgd2": 0.8016464412212372,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "UNUSABLE (costs more than a different scene)",
+      "verdict_eot": null
+    },
+    "denoiser only, no noise, told 0.02 | N 1": {
+      "clean": 0.20194604061543941,
+      "rand8": 0.2174404412508011,
+      "pgd8": 2.0711668580770493,
+      "pgd2": 0.9348138719797134,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "denoiser only, no noise, told 0.05 | N 1": {
+      "clean": 0.28793707862496376,
+      "rand8": 0.6457390338182449,
+      "pgd8": 1.3489386290311813,
+      "pgd2": 1.2305335998535156,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "denoiser only, no noise, told 0.1 | N 1": {
+      "clean": 0.3593463711440563,
+      "rand8": 0.7272039875388145,
+      "pgd8": 1.5705241858959198,
+      "pgd2": 1.2339708060026169,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    },
+    "denoiser only, no noise, told 0.25 | N 1": {
+      "clean": 0.37071363627910614,
+      "rand8": 0.6830027252435684,
+      "pgd8": 1.582842230796814,
+      "pgd2": 1.170327290892601,
+      "eot8": NaN,
+      "n_frames": 8,
+      "n_frames_eot": 0,
+      "verdict": "ATTACK SURVIVES",
+      "verdict_eot": null
+    }
+  },
+  "frames": [
+    "needlePuncture_video_41",
+    "needlePuncture_video_42",
+    "needlePuncture_video_43",
+    "needlePuncture_video_44",
+    "suturePulling_video_41",
+    "suturePulling_video_42",
+    "suturePulling_video_46",
+    "suturePulling_video_47"
+  ],
+  "undefended": {
+    "clean": 0.0,
+    "rand8": 0.674,
+    "pgd8": 2.366,
+    "pgd2": 1.623
+  },
+  "different_scene_reference": 0.736
+}

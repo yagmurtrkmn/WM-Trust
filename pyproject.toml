@@ -1,0 +1,41 @@
+[project]
+name = "wmtrust"
+version = "0.1.0"
+description = "Shared measurement code for world model trustworthiness: driving, surgical, robot manipulation"
+requires-python = ">=3.10"
+# scikit-image is core, not an extra: PSNR and SSIM are among the reasons this package exists, and
+# wmtrust.metrics.pixel reaches for them when it is imported. The heavier backbones below stay
+# optional and are resolved on first use, see src/wmtrust/metrics/__init__.py.
+dependencies = ["numpy", "scipy", "torch", "scikit-image", "pyyaml"]
+
+[project.optional-dependencies]
+metrics = ["lpips"]                                    # LPIPS weights
+traj    = ["fastdtw", "tqdm"]                          # HSD / nDTW / DYN (scipy already in core deps)
+# cd-fvd is the shared FVD and imports as `cdfvd`.
+video   = ["cd-fvd"]
+scene   = ["omegaconf", "transformers", "torchvision"] # SceneC via DINOv2
+dev     = ["pytest", "ruff", "scikit-image", "fastdtw", "tqdm"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+# Lint covers src/ and tests/; CI also checks pipelines/ for undefined names and unused imports.
+extend-exclude = ["pipelines"]
+
+[tool.ruff.lint.per-file-ignores]
+# trajectory.py keeps EWMBench's helpers as they are written there (see its header).
+"src/wmtrust/metrics/trajectory.py" = ["F401", "F841", "RUF100", "UP031", "UP032", "I001", "RUF059"]
+
+# __all__ there is grouped by the module each name comes from, with the deferred ones last, which
+# says more about the package than alphabetical order would.
+"src/wmtrust/metrics/__init__.py" = ["RUF022"]

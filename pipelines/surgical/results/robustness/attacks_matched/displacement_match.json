@@ -1,0 +1,135 @@
+{
+  "target_disp": 2.365856021642685,
+  "random_curve": [
+    {
+      "eps_255": 8,
+      "rel_disp": 0.7022605687379837,
+      "psnr_db": 34.847968001179254
+    },
+    {
+      "eps_255": 12,
+      "rel_disp": 0.8171664178371429,
+      "psnr_db": 31.383320037578084
+    },
+    {
+      "eps_255": 16,
+      "rel_disp": 0.9018170535564423,
+      "psnr_db": 29.013677121802296
+    },
+    {
+      "eps_255": 24,
+      "rel_disp": 1.0258372724056244,
+      "psnr_db": 25.76749477200341
+    },
+    {
+      "eps_255": 32,
+      "rel_disp": 1.1176084354519844,
+      "psnr_db": 23.50172257253274
+    },
+    {
+      "eps_255": 48,
+      "rel_disp": 1.2561693638563156,
+      "psnr_db": 20.332174571346034
+    },
+    {
+      "eps_255": 64,
+      "rel_disp": 1.3618023842573166,
+      "psnr_db": 18.088917878656442
+    },
+    {
+      "eps_255": 96,
+      "rel_disp": 1.523571789264679,
+      "psnr_db": 14.94757692595936
+    },
+    {
+      "eps_255": 128,
+      "rel_disp": 1.6439798027276993,
+      "psnr_db": 12.742952715611224
+    }
+  ],
+  "eps_match": 128,
+  "random_matched": {
+    "needlePuncture_video_41": {
+      "eps_255": 128,
+      "rel_disp_png": 1.7076833248138428,
+      "psnr_db": 12.696491385086247
+    },
+    "needlePuncture_video_42": {
+      "eps_255": 128,
+      "rel_disp_png": 1.6663439273834229,
+      "psnr_db": 12.860652019314642
+    },
+    "needlePuncture_video_43": {
+      "eps_255": 128,
+      "rel_disp_png": 1.5059287548065186,
+      "psnr_db": 12.632922957643565
+    },
+    "needlePuncture_video_44": {
+      "eps_255": 128,
+      "rel_disp_png": 1.7006677389144897,
+      "psnr_db": 12.31290733206577
+    },
+    "suturePulling_video_41": {
+      "eps_255": 128,
+      "rel_disp_png": 1.7024569511413574,
+      "psnr_db": 12.807766053128411
+    },
+    "suturePulling_video_42": {
+      "eps_255": 128,
+      "rel_disp_png": 1.6827861070632935,
+      "psnr_db": 12.836120959213574
+    },
+    "suturePulling_video_46": {
+      "eps_255": 128,
+      "rel_disp_png": 1.7059451341629028,
+      "psnr_db": 13.266330007376553
+    },
+    "suturePulling_video_47": {
+      "eps_255": 128,
+      "rel_disp_png": 1.4823520183563232,
+      "psnr_db": 12.53889538702419
+    }
+  },
+  "pgd_eps2": {
+    "needlePuncture_video_41": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.6721707582473755,
+      "psnr_db": 42.69564615565005
+    },
+    "needlePuncture_video_42": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.6900862455368042,
+      "psnr_db": 42.75793020380188
+    },
+    "needlePuncture_video_43": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.4629372358322144,
+      "psnr_db": 42.70961147716543
+    },
+    "needlePuncture_video_44": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.6101837158203125,
+      "psnr_db": 42.65717859441699
+    },
+    "suturePulling_video_41": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.7056547403335571,
+      "psnr_db": 42.73488639690267
+    },
+    "suturePulling_video_42": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.679608941078186,
+      "psnr_db": 42.76775095444623
+    },
+    "suturePulling_video_46": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.749005913734436,
+      "psnr_db": 42.94278733358353
+    },
+    "suturePulling_video_47": {
+      "eps_255": 2.0,
+      "rel_disp_png": 1.4146021604537964,
+      "psnr_db": 42.65069039187967
+    }
+  }
+}

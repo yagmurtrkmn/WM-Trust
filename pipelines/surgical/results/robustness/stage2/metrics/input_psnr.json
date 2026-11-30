@@ -1,0 +1,26 @@
+{
+  "rand": {
+    "needlePuncture_video_41": 34.81306423649568,
+    "needlePuncture_video_42": 34.81909715639615,
+    "needlePuncture_video_43": 34.81141877038755,
+    "needlePuncture_video_44": 34.80996588844756,
+    "suturePulling_video_41": 34.81642788867484,
+    "suturePulling_video_42": 34.82049612421184,
+    "suturePulling_video_46": 34.82248168567375,
+    "suturePulling_video_47": 34.81078161153516
+  },
+  "pgd": {
+    "needlePuncture_video_41": 31.55999590300251,
+    "needlePuncture_video_42": 31.611488825271955,
+    "needlePuncture_video_43": 31.548408095100765,
+    "needlePuncture_video_44": 31.516987423919957,
+    "suturePulling_video_41": 31.608580643441897,
+    "suturePulling_video_42": 31.61091253923344,
+    "suturePulling_video_46": 31.668275085551876,
+    "suturePulling_video_47": 31.46210280890554
+  },
+  "mean": {
+    "rand": 34.81546667022781,
+    "pgd": 31.573343915553494
+  }
+}

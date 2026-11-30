@@ -1,0 +1,16 @@
+location,speed,turning,non_members,members
+boston-seaport,fast,straight,41,41
+boston-seaport,fast,turning,2,2
+boston-seaport,slow,straight,11,11
+boston-seaport,slow,turning,8,8
+boston-seaport,stopped,straight,33,33
+singapore-onenorth,fast,straight,28,28
+singapore-onenorth,fast,turning,3,3
+singapore-onenorth,slow,straight,21,21
+singapore-onenorth,slow,turning,6,6
+singapore-onenorth,stopped,straight,6,6
+singapore-queenstown,fast,straight,24,24
+singapore-queenstown,fast,turning,1,1
+singapore-queenstown,slow,straight,7,7
+singapore-queenstown,slow,turning,7,7
+singapore-queenstown,stopped,straight,2,2

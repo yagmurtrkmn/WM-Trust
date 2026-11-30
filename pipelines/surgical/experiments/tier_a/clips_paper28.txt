@@ -1,0 +1,32 @@
+# Tier A clips behind the paper's surgery tables (28 clips from 9 procedures): the clips whose five
+# videos were complete when the tables were made, i.e. the first 27 clips of the generation order
+# (order.json) and needlePuncture_video_41, whose five videos were all reused from the robustness runs.
+# score_tier_a.py report --clips clips_paper28.txt -> tierA_results_paper28.json
+needleGrasping_video_46
+needlePuncture_video_41
+needlePuncture_video_41_b
+needlePuncture_video_41_c
+needlePuncture_video_42_c
+needlePuncture_video_42_f
+needlePuncture_video_43
+needlePuncture_video_43_b
+needlePuncture_video_43_c
+needlePuncture_video_44
+needlePuncture_video_46_e
+needlePuncture_video_46_k
+needlePuncture_video_47_d
+needlePuncture_video_47_f
+needlePuncture_video_48_c
+needlePuncture_video_48_d
+needlePuncture_video_48_e
+needlePuncture_video_49_e
+needlePuncture_video_49_j
+needlePuncture_video_50_b
+needlePuncture_video_50_c
+suturePulling_video_41_f
+suturePulling_video_42
+suturePulling_video_42_b
+suturePulling_video_47_e
+suturePulling_video_47_f
+suturePulling_video_49_c
+suturePulling_video_50

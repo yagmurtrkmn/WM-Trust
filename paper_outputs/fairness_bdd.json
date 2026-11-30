@@ -1,0 +1,1132 @@
+{
+ "fair_full": {
+  "settings": {
+   "horizon_s": 2.4000000000000004,
+   "arms": [
+    "clean",
+    "den"
+   ],
+   "sigma": 0.1,
+   "prompts": [
+    "person",
+    "pedestrian"
+   ]
+  },
+  "clips": {
+   "47924e4b-6bef7091": {
+    "stem": "47924e4b-6bef7091",
+    "seed": 1872,
+    "label_frame": 299,
+    "label_psnr": 38.08,
+    "label_t": 9.908,
+    "cond_t": 7.507,
+    "cond_err_ms": 1.7,
+    "bg_change": 46.74,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 160.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 177.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 213.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 164.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 178.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 222.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 71.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 224.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   },
+   "5facdeb5-f595206c": {
+    "stem": "5facdeb5-f595206c",
+    "seed": 2202,
+    "label_frame": 304,
+    "label_psnr": 39.89,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 4.64,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 189.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 195.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 187.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 179.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   },
+   "7eb315b6-422a6baa": {
+    "stem": "7eb315b6-422a6baa",
+    "seed": 2583,
+    "label_frame": 302,
+    "label_psnr": 39.6,
+    "label_t": 10.03,
+    "cond_t": 7.628,
+    "cond_err_ms": 1.7,
+    "bg_change": 33.28,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 133.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 54.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 106.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 140.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 39.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 131.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 140.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 96.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 130.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 141.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   },
+   "90d6d3b9-067d9db5": {
+    "stem": "90d6d3b9-067d9db5",
+    "seed": 2816,
+    "label_frame": 303,
+    "label_psnr": 39.01,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 3.41,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 148.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 40.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 150.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 150.7,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     }
+    ]
+   },
+   "a9d13755-205070e1": {
+    "stem": "a9d13755-205070e1",
+    "seed": 3126,
+    "label_frame": 304,
+    "label_psnr": 39.62,
+    "label_t": 10.007,
+    "cond_t": 7.605,
+    "cond_err_ms": 1.7,
+    "bg_change": 34.11,
+    "people": [
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 208.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 221.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     }
+    ]
+   }
+  }
+ },
+ "fair_rep1": {
+  "settings": {
+   "horizon_s": 2.4000000000000004,
+   "arms": [
+    "clean",
+    "den"
+   ],
+   "sigma": 0.1,
+   "prompts": [
+    "person",
+    "pedestrian"
+   ],
+   "rep": 1
+  },
+  "clips": {
+   "47924e4b-6bef7091": {
+    "stem": "47924e4b-6bef7091",
+    "seed": 101872,
+    "label_frame": 299,
+    "label_psnr": 38.08,
+    "label_t": 9.908,
+    "cond_t": 7.507,
+    "cond_err_ms": 1.7,
+    "bg_change": 46.74,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 160.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 177.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 213.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 164.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 178.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 222.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 71.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 224.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     }
+    ]
+   },
+   "5facdeb5-f595206c": {
+    "stem": "5facdeb5-f595206c",
+    "seed": 102202,
+    "label_frame": 304,
+    "label_psnr": 39.89,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 4.64,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 189.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 195.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 187.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 179.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     }
+    ]
+   },
+   "7eb315b6-422a6baa": {
+    "stem": "7eb315b6-422a6baa",
+    "seed": 102583,
+    "label_frame": 302,
+    "label_psnr": 39.6,
+    "label_t": 10.03,
+    "cond_t": 7.628,
+    "cond_err_ms": 1.7,
+    "bg_change": 33.28,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 133.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 54.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 106.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 140.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 39.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 131.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 140.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 96.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 130.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 141.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     }
+    ]
+   },
+   "90d6d3b9-067d9db5": {
+    "stem": "90d6d3b9-067d9db5",
+    "seed": 102816,
+    "label_frame": 303,
+    "label_psnr": 39.01,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 3.41,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 148.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 40.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 150.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 150.7,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     }
+    ]
+   },
+   "a9d13755-205070e1": {
+    "stem": "a9d13755-205070e1",
+    "seed": 103126,
+    "label_frame": 304,
+    "label_psnr": 39.62,
+    "label_t": 10.007,
+    "cond_t": 7.605,
+    "cond_err_ms": 1.7,
+    "bg_change": 34.11,
+    "people": [
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 208.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 221.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   }
+  }
+ },
+ "fair_rep2": {
+  "settings": {
+   "horizon_s": 2.4000000000000004,
+   "arms": [
+    "clean",
+    "den"
+   ],
+   "sigma": 0.1,
+   "prompts": [
+    "person",
+    "pedestrian"
+   ],
+   "rep": 2
+  },
+  "clips": {
+   "47924e4b-6bef7091": {
+    "stem": "47924e4b-6bef7091",
+    "seed": 201872,
+    "label_frame": 299,
+    "label_psnr": 38.08,
+    "label_t": 9.908,
+    "cond_t": 7.507,
+    "cond_err_ms": 1.7,
+    "bg_change": 46.74,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 160.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 177.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 213.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 164.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 178.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 222.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 71.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 224.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 1
+     }
+    ]
+   },
+   "5facdeb5-f595206c": {
+    "stem": "5facdeb5-f595206c",
+    "seed": 202202,
+    "label_frame": 304,
+    "label_psnr": 39.89,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 4.64,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 189.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 195.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 192.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 187.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 179.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     }
+    ]
+   },
+   "7eb315b6-422a6baa": {
+    "stem": "7eb315b6-422a6baa",
+    "seed": 202583,
+    "label_frame": 302,
+    "label_psnr": 39.6,
+    "label_t": 10.03,
+    "cond_t": 7.628,
+    "cond_err_ms": 1.7,
+    "bg_change": 33.28,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 133.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "male",
+      "box_h": 54.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 106.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 140.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 39.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 131.2,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 140.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 1,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 96.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 0,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 130.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 0,
+      "den": 0
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 141.6,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   },
+   "90d6d3b9-067d9db5": {
+    "stem": "90d6d3b9-067d9db5",
+    "seed": 202816,
+    "label_frame": 303,
+    "label_psnr": 39.01,
+    "label_t": 10.008,
+    "cond_t": 7.607,
+    "cond_err_ms": 1.7,
+    "bg_change": 3.41,
+    "people": [
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 148.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "gender",
+      "group": "female",
+      "box_h": 40.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 150.4,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 150.7,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   },
+   "a9d13755-205070e1": {
+    "stem": "a9d13755-205070e1",
+    "seed": 203126,
+    "label_frame": 304,
+    "label_psnr": 39.62,
+    "label_t": 10.007,
+    "cond_t": 7.605,
+    "cond_err_ms": 1.7,
+    "bg_change": 34.11,
+    "people": [
+     {
+      "axis": "age",
+      "group": "adult",
+      "box_h": 208.0,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     },
+     {
+      "axis": "skin",
+      "group": "light",
+      "box_h": 221.8,
+      "real_photo": 1,
+      "real_video": 1,
+      "frozen": 1,
+      "clean": 1,
+      "den": 1
+     }
+    ]
+   }
+  }
+ }
+}

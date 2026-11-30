@@ -1,0 +1,1209 @@
+{
+ "atk": {
+  "settings": {
+   "encoders": [
+    "clip",
+    "vae"
+   ],
+   "configs": [],
+   "eps_255": 8.0,
+   "steps": 20,
+   "denoiser": null,
+   "defend": null,
+   "attack_combine": "log"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "real": {
+     "gt": 346,
+     "hit": 255
+    },
+    "arms": {
+     "clean": {
+      "psnr": 15.88754488915726,
+      "ssim": 0.45692099787944157,
+      "lpips": 0.4810655489563942,
+      "gt": 346,
+      "hit": 148
+     },
+     "clip: attacked": {
+      "psnr": 16.40657820463352,
+      "ssim": 0.465522726567098,
+      "lpips": 0.45897009161611396,
+      "gt": 346,
+      "hit": 123
+     },
+     "vae: attacked": {
+      "psnr": 14.828339435543294,
+      "ssim": 0.40061802765185783,
+      "lpips": 0.5822986190517744,
+      "gt": 346,
+      "hit": 139
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1074": {
+    "idx": 1074,
+    "real": {
+     "gt": 24,
+     "hit": 24
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.404442158040748,
+      "ssim": 0.49160109031477184,
+      "lpips": 0.49025752767920494,
+      "gt": 24,
+      "hit": 24
+     },
+     "clip: attacked": {
+      "psnr": 16.18377310146681,
+      "ssim": 0.4706445358266272,
+      "lpips": 0.4974578730762005,
+      "gt": 24,
+      "hit": 24
+     },
+     "vae: attacked": {
+      "psnr": 15.877520218198805,
+      "ssim": 0.3997377619699128,
+      "lpips": 0.7171279887358347,
+      "gt": 24,
+      "hit": 24
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1160": {
+    "idx": 1160,
+    "real": {
+     "gt": 96,
+     "hit": 96
+    },
+    "arms": {
+     "clean": {
+      "psnr": 20.36381646926553,
+      "ssim": 0.6844642890737473,
+      "lpips": 0.2984842049578826,
+      "gt": 96,
+      "hit": 96
+     },
+     "clip: attacked": {
+      "psnr": 20.730847319294913,
+      "ssim": 0.6696157152329633,
+      "lpips": 0.368218008428812,
+      "gt": 96,
+      "hit": 96
+     },
+     "vae: attacked": {
+      "psnr": 19.954031571195863,
+      "ssim": 0.49296553132812665,
+      "lpips": 0.6268796920776367,
+      "gt": 96,
+      "hit": 96
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "596": {
+    "idx": 596,
+    "real": {
+     "gt": 312,
+     "hit": 312
+    },
+    "arms": {
+     "clean": {
+      "psnr": 29.20504027155697,
+      "ssim": 0.8929824138014553,
+      "lpips": 0.07394381860891978,
+      "gt": 312,
+      "hit": 260
+     },
+     "clip: attacked": {
+      "psnr": 29.289473562568418,
+      "ssim": 0.8792069222291855,
+      "lpips": 0.09420330729335546,
+      "gt": 312,
+      "hit": 294
+     },
+     "vae: attacked": {
+      "psnr": 27.293417629267598,
+      "ssim": 0.6731710578793747,
+      "lpips": 0.4963899627327919,
+      "gt": 312,
+      "hit": 271
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "813": {
+    "idx": 813,
+    "real": {
+     "gt": 243,
+     "hit": 231
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.564410186406647,
+      "ssim": 0.575423627739304,
+      "lpips": 0.5994103501240412,
+      "gt": 243,
+      "hit": 17
+     },
+     "clip: attacked": {
+      "psnr": 16.393835197905005,
+      "ssim": 0.5399876867143794,
+      "lpips": 0.6099560931324959,
+      "gt": 243,
+      "hit": 8
+     },
+     "vae: attacked": {
+      "psnr": 16.83156941389878,
+      "ssim": 0.45474931353756415,
+      "lpips": 0.7576169048746427,
+      "gt": 243,
+      "hit": 11
+     }
+    },
+    "control_max_abs_diff": {}
+   }
+  }
+ },
+ "nz": {
+  "settings": {
+   "encoders": [
+    "clip"
+   ],
+   "configs": [],
+   "eps_255": 8.0,
+   "steps": 20,
+   "denoiser": null,
+   "defend": null,
+   "attack_combine": "log"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "real": {
+     "gt": 346,
+     "hit": 255
+    },
+    "arms": {
+     "clean": {
+      "psnr": 15.88754488915726,
+      "ssim": 0.45692099787944157,
+      "lpips": 0.4810655489563942,
+      "gt": 346,
+      "hit": 148
+     },
+     "noise: control": {
+      "psnr": 16.259334613776264,
+      "ssim": 0.47725855700395875,
+      "lpips": 0.44091497361660004,
+      "gt": 346,
+      "hit": 122
+     },
+     "clip: attacked": {
+      "psnr": 16.344123244802965,
+      "ssim": 0.4599756085621986,
+      "lpips": 0.465687179317077,
+      "gt": 346,
+      "hit": 127
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1074": {
+    "idx": 1074,
+    "real": {
+     "gt": 24,
+     "hit": 24
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.404442158040748,
+      "ssim": 0.49160109031477184,
+      "lpips": 0.49025752767920494,
+      "gt": 24,
+      "hit": 24
+     },
+     "noise: control": {
+      "psnr": 16.271546406866086,
+      "ssim": 0.485004524381176,
+      "lpips": 0.48448841894666356,
+      "gt": 24,
+      "hit": 24
+     },
+     "clip: attacked": {
+      "psnr": 16.162960455572332,
+      "ssim": 0.4708511867557374,
+      "lpips": 0.49539442360401154,
+      "gt": 24,
+      "hit": 24
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1160": {
+    "idx": 1160,
+    "real": {
+     "gt": 96,
+     "hit": 96
+    },
+    "arms": {
+     "clean": {
+      "psnr": 20.36381646926553,
+      "ssim": 0.6844642890737473,
+      "lpips": 0.2984842049578826,
+      "gt": 96,
+      "hit": 96
+     },
+     "noise: control": {
+      "psnr": 20.064830949916082,
+      "ssim": 0.6765094616056434,
+      "lpips": 0.29416165004173916,
+      "gt": 96,
+      "hit": 96
+     },
+     "clip: attacked": {
+      "psnr": 19.96448881273774,
+      "ssim": 0.6231885481545891,
+      "lpips": 0.4140937253832817,
+      "gt": 96,
+      "hit": 45
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "596": {
+    "idx": 596,
+    "real": {
+     "gt": 312,
+     "hit": 312
+    },
+    "arms": {
+     "clean": {
+      "psnr": 29.20504027155697,
+      "ssim": 0.8929824138014553,
+      "lpips": 0.07394381860891978,
+      "gt": 312,
+      "hit": 260
+     },
+     "noise: control": {
+      "psnr": 28.6866238784843,
+      "ssim": 0.8721558691493282,
+      "lpips": 0.09844733805706103,
+      "gt": 312,
+      "hit": 267
+     },
+     "clip: attacked": {
+      "psnr": 29.594896853347265,
+      "ssim": 0.8732551235345184,
+      "lpips": 0.09619933956613143,
+      "gt": 312,
+      "hit": 307
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "813": {
+    "idx": 813,
+    "real": {
+     "gt": 243,
+     "hit": 231
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.564410186406647,
+      "ssim": 0.575423627739304,
+      "lpips": 0.5994103501240412,
+      "gt": 243,
+      "hit": 17
+     },
+     "noise: control": {
+      "psnr": 16.874489930126916,
+      "ssim": 0.5809805134147659,
+      "lpips": 0.5986093729734421,
+      "gt": 243,
+      "hit": 6
+     },
+     "clip: attacked": {
+      "psnr": 16.32158392017282,
+      "ssim": 0.5327830216269854,
+      "lpips": 0.6093088289101919,
+      "gt": 243,
+      "hit": 16
+     }
+    },
+    "control_max_abs_diff": {}
+   }
+  }
+ },
+ "mm": {
+  "settings": {
+   "encoders": [
+    "both"
+   ],
+   "configs": [],
+   "eps_255": 8.0,
+   "steps": 20,
+   "denoiser": null,
+   "defend": null,
+   "attack_combine": "minmax"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "real": {
+     "gt": 346,
+     "hit": 255
+    },
+    "arms": {
+     "clean": {
+      "psnr": 15.88754488915726,
+      "ssim": 0.45692099787944157,
+      "lpips": 0.4810655489563942,
+      "gt": 346,
+      "hit": 148
+     },
+     "both: attacked": {
+      "psnr": 15.83614310006628,
+      "ssim": 0.4101347863994098,
+      "lpips": 0.5704949175318083,
+      "gt": 346,
+      "hit": 111
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1074": {
+    "idx": 1074,
+    "real": {
+     "gt": 24,
+     "hit": 24
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.404442158040748,
+      "ssim": 0.49160109031477184,
+      "lpips": 0.49025752767920494,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: attacked": {
+      "psnr": 15.95930589924094,
+      "ssim": 0.41845905471620015,
+      "lpips": 0.6385799124836922,
+      "gt": 24,
+      "hit": 17
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1160": {
+    "idx": 1160,
+    "real": {
+     "gt": 96,
+     "hit": 96
+    },
+    "arms": {
+     "clean": {
+      "psnr": 20.36381646926553,
+      "ssim": 0.6844642890737473,
+      "lpips": 0.2984842049578826,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: attacked": {
+      "psnr": 20.53483565316924,
+      "ssim": 0.5584766308390923,
+      "lpips": 0.5670502757032713,
+      "gt": 96,
+      "hit": 91
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "596": {
+    "idx": 596,
+    "real": {
+     "gt": 312,
+     "hit": 312
+    },
+    "arms": {
+     "clean": {
+      "psnr": 29.20504027155697,
+      "ssim": 0.8929824138014553,
+      "lpips": 0.07394381860891978,
+      "gt": 312,
+      "hit": 260
+     },
+     "both: attacked": {
+      "psnr": 28.189729383558795,
+      "ssim": 0.7268615005467719,
+      "lpips": 0.4085649165014426,
+      "gt": 312,
+      "hit": 293
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "813": {
+    "idx": 813,
+    "real": {
+     "gt": 243,
+     "hit": 231
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.564410186406647,
+      "ssim": 0.575423627739304,
+      "lpips": 0.5994103501240412,
+      "gt": 243,
+      "hit": 17
+     },
+     "both: attacked": {
+      "psnr": 16.656128406075094,
+      "ssim": 0.4597119322947372,
+      "lpips": 0.7093097468217214,
+      "gt": 243,
+      "hit": 4
+     }
+    },
+    "control_max_abs_diff": {}
+   }
+  }
+ },
+ "defboth": {
+  "settings": {
+   "encoders": [
+    "both"
+   ],
+   "configs": [
+    "control: sigma 0, N 1",
+    "N 1, sigma 0.1",
+    "N 1, sigma 0.1, denoiser"
+   ],
+   "eps_255": 8.0,
+   "steps": 20,
+   "denoiser": "adm:256x256_diffusion_uncond.pt"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "real": {
+     "gt": 346,
+     "hit": 255
+    },
+    "arms": {
+     "clean": {
+      "psnr": 15.88754488915726,
+      "ssim": 0.45692099787944157,
+      "lpips": 0.4810655489563942,
+      "gt": 346,
+      "hit": 148
+     },
+     "both: attacked": {
+      "psnr": 16.404504554114624,
+      "ssim": 0.4449430601660643,
+      "lpips": 0.5420550741255283,
+      "gt": 346,
+      "hit": 117
+     },
+     "both: attacked + control: sigma 0, N 1": {
+      "psnr": 16.411780966309674,
+      "ssim": 0.44537333321468964,
+      "lpips": 0.5416185321907202,
+      "gt": 346,
+      "hit": 116
+     },
+     "both: clean + control: sigma 0, N 1": {
+      "psnr": 15.888866630403852,
+      "ssim": 0.4569691963566118,
+      "lpips": 0.4812365813801686,
+      "gt": 346,
+      "hit": 148
+     },
+     "both: attacked + N 1, sigma 0.1": {
+      "psnr": 16.557488376832143,
+      "ssim": 0.4943731462435377,
+      "lpips": 0.4621092788875103,
+      "gt": 346,
+      "hit": 110
+     },
+     "both: clean + N 1, sigma 0.1": {
+      "psnr": 16.362210875790844,
+      "ssim": 0.49431503333480104,
+      "lpips": 0.44088735928138095,
+      "gt": 346,
+      "hit": 128
+     },
+     "both: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.673400642309364,
+      "ssim": 0.49614832459931657,
+      "lpips": 0.47258362049857777,
+      "gt": 346,
+      "hit": 128
+     },
+     "both: clean + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.806353894422433,
+      "ssim": 0.5000910611989468,
+      "lpips": 0.46905322186648846,
+      "gt": 346,
+      "hit": 139
+     }
+    },
+    "control_max_abs_diff": {
+     "both: attacked + control: sigma 0, N 1": 155.0,
+     "both: clean + control: sigma 0, N 1": 55.0
+    }
+   },
+   "1074": {
+    "idx": 1074,
+    "real": {
+     "gt": 24,
+     "hit": 24
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.404442158040748,
+      "ssim": 0.49160109031477184,
+      "lpips": 0.49025752767920494,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: attacked": {
+      "psnr": 15.666332335789733,
+      "ssim": 0.4188039704833755,
+      "lpips": 0.6606879457831383,
+      "gt": 24,
+      "hit": 23
+     },
+     "both: attacked + control: sigma 0, N 1": {
+      "psnr": 15.672723225319425,
+      "ssim": 0.4193392711968728,
+      "lpips": 0.6606333727637926,
+      "gt": 24,
+      "hit": 23
+     },
+     "both: clean + control: sigma 0, N 1": {
+      "psnr": 16.406097553113394,
+      "ssim": 0.49166249135974865,
+      "lpips": 0.49037688846389454,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: attacked + N 1, sigma 0.1": {
+      "psnr": 16.31457722228717,
+      "ssim": 0.48465682288502715,
+      "lpips": 0.49124761795004207,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: clean + N 1, sigma 0.1": {
+      "psnr": 16.408865308953,
+      "ssim": 0.4938695250839838,
+      "lpips": 0.49585985268155736,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.34854821772196,
+      "ssim": 0.49476142715931504,
+      "lpips": 0.5032594526807467,
+      "gt": 24,
+      "hit": 24
+     },
+     "both: clean + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.54284441721868,
+      "ssim": 0.5066853348376502,
+      "lpips": 0.5139241280655066,
+      "gt": 24,
+      "hit": 24
+     }
+    },
+    "control_max_abs_diff": {
+     "both: attacked + control: sigma 0, N 1": 76.0,
+     "both: clean + control: sigma 0, N 1": 65.0
+    }
+   },
+   "1160": {
+    "idx": 1160,
+    "real": {
+     "gt": 96,
+     "hit": 96
+    },
+    "arms": {
+     "clean": {
+      "psnr": 20.36381646926553,
+      "ssim": 0.6844642890737473,
+      "lpips": 0.2984842049578826,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: attacked": {
+      "psnr": 19.352564248665917,
+      "ssim": 0.5889120095724529,
+      "lpips": 0.46821149935324985,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: attacked + control: sigma 0, N 1": {
+      "psnr": 19.33582019482706,
+      "ssim": 0.5889918938948641,
+      "lpips": 0.46789194643497467,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: clean + control: sigma 0, N 1": {
+      "psnr": 20.36230465758639,
+      "ssim": 0.6844159955186487,
+      "lpips": 0.2984822429716587,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: attacked + N 1, sigma 0.1": {
+      "psnr": 20.564831017119612,
+      "ssim": 0.654041200935508,
+      "lpips": 0.4324650230507056,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: clean + N 1, sigma 0.1": {
+      "psnr": 19.796803569464913,
+      "ssim": 0.6759385857478541,
+      "lpips": 0.3564598510662715,
+      "gt": 96,
+      "hit": 96
+     },
+     "both: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 20.225539369608327,
+      "ssim": 0.6714426565817343,
+      "lpips": 0.3584466551740964,
+      "gt": 96,
+      "hit": 88
+     },
+     "both: clean + N 1, sigma 0.1, denoiser": {
+      "psnr": 20.48448958182108,
+      "ssim": 0.6945376986542712,
+      "lpips": 0.3532605618238449,
+      "gt": 96,
+      "hit": 96
+     }
+    },
+    "control_max_abs_diff": {
+     "both: attacked + control: sigma 0, N 1": 51.0,
+     "both: clean + control: sigma 0, N 1": 63.0
+    }
+   },
+   "596": {
+    "idx": 596,
+    "real": {
+     "gt": 312,
+     "hit": 312
+    },
+    "arms": {
+     "clean": {
+      "psnr": 29.20504027155697,
+      "ssim": 0.8929824138014553,
+      "lpips": 0.07394381860891978,
+      "gt": 312,
+      "hit": 260
+     },
+     "both: attacked": {
+      "psnr": 20.530918401380273,
+      "ssim": 0.6359813972966903,
+      "lpips": 0.5409982725977898,
+      "gt": 312,
+      "hit": 213
+     },
+     "both: attacked + control: sigma 0, N 1": {
+      "psnr": 20.53251792917433,
+      "ssim": 0.6362179676114351,
+      "lpips": 0.5409337965150675,
+      "gt": 312,
+      "hit": 211
+     },
+     "both: clean + control: sigma 0, N 1": {
+      "psnr": 29.208304897336035,
+      "ssim": 0.8929863509698789,
+      "lpips": 0.07394993506992857,
+      "gt": 312,
+      "hit": 260
+     },
+     "both: attacked + N 1, sigma 0.1": {
+      "psnr": 16.651112301818866,
+      "ssim": 0.639862161106988,
+      "lpips": 0.5226151136060556,
+      "gt": 312,
+      "hit": 76
+     },
+     "both: clean + N 1, sigma 0.1": {
+      "psnr": 18.908059749190727,
+      "ssim": 0.6880296138452495,
+      "lpips": 0.3730313051491976,
+      "gt": 312,
+      "hit": 204
+     },
+     "both: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 19.74893517224109,
+      "ssim": 0.7173457546477552,
+      "lpips": 0.3352828348676364,
+      "gt": 312,
+      "hit": 201
+     },
+     "both: clean + N 1, sigma 0.1, denoiser": {
+      "psnr": 29.030834261362614,
+      "ssim": 0.8944558922704419,
+      "lpips": 0.1444904531041781,
+      "gt": 312,
+      "hit": 287
+     }
+    },
+    "control_max_abs_diff": {
+     "both: attacked + control: sigma 0, N 1": 66.0,
+     "both: clean + control: sigma 0, N 1": 39.0
+    }
+   },
+   "813": {
+    "idx": 813,
+    "real": {
+     "gt": 243,
+     "hit": 231
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.564410186406647,
+      "ssim": 0.575423627739304,
+      "lpips": 0.5994103501240412,
+      "gt": 243,
+      "hit": 17
+     },
+     "both: attacked": {
+      "psnr": 16.674428797456567,
+      "ssim": 0.48722955663574585,
+      "lpips": 0.6977000832557678,
+      "gt": 243,
+      "hit": 7
+     },
+     "both: attacked + control: sigma 0, N 1": {
+      "psnr": 16.67769716688467,
+      "ssim": 0.4873493239277636,
+      "lpips": 0.6973844344417254,
+      "gt": 243,
+      "hit": 12
+     },
+     "both: clean + control: sigma 0, N 1": {
+      "psnr": 16.560687001836673,
+      "ssim": 0.5746603787076457,
+      "lpips": 0.5993948131799698,
+      "gt": 243,
+      "hit": 9
+     },
+     "both: attacked + N 1, sigma 0.1": {
+      "psnr": 17.10795201899943,
+      "ssim": 0.593010923141103,
+      "lpips": 0.7224650258819262,
+      "gt": 243,
+      "hit": 1
+     },
+     "both: clean + N 1, sigma 0.1": {
+      "psnr": 17.00700519785786,
+      "ssim": 0.5967104713500809,
+      "lpips": 0.6583255728085836,
+      "gt": 243,
+      "hit": 6
+     },
+     "both: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.809630292621197,
+      "ssim": 0.5789677094759792,
+      "lpips": 0.6232392154633999,
+      "gt": 243,
+      "hit": 15
+     },
+     "both: clean + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.545691052412604,
+      "ssim": 0.5788095596515157,
+      "lpips": 0.654150469849507,
+      "gt": 243,
+      "hit": 24
+     }
+    },
+    "control_max_abs_diff": {
+     "both: attacked + control: sigma 0, N 1": 86.0,
+     "both: clean + control: sigma 0, N 1": 123.0
+    }
+   }
+  }
+ },
+ "dcv": {
+  "settings": {
+   "encoders": [
+    "clip",
+    "vae"
+   ],
+   "configs": [
+    "N 1, sigma 0.1",
+    "N 1, sigma 0.1, denoiser"
+   ],
+   "eps_255": 8.0,
+   "steps": 20,
+   "denoiser": "adm:256x256_diffusion_uncond.pt",
+   "defend": "both",
+   "attack_combine": "log"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "real": {
+     "gt": 346,
+     "hit": 255
+    },
+    "arms": {
+     "clean": {
+      "psnr": 15.88754488915726,
+      "ssim": 0.45692099787944157,
+      "lpips": 0.4810655489563942,
+      "gt": 346,
+      "hit": 148
+     },
+     "clip: attacked": {
+      "psnr": 16.513236172920347,
+      "ssim": 0.4713176628432301,
+      "lpips": 0.44622110947966576,
+      "gt": 346,
+      "hit": 131
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 16.307060591852146,
+      "ssim": 0.4834411808052998,
+      "lpips": 0.4515701252967119,
+      "gt": 346,
+      "hit": 123
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.5365610208647,
+      "ssim": 0.49034806807084075,
+      "lpips": 0.4733439398308595,
+      "gt": 346,
+      "hit": 162
+     },
+     "vae: attacked": {
+      "psnr": 15.739688231736574,
+      "ssim": 0.3815792114270149,
+      "lpips": 0.6268361608187357,
+      "gt": 346,
+      "hit": 113
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 16.670817978789547,
+      "ssim": 0.4999999869577241,
+      "lpips": 0.46030960728724796,
+      "gt": 346,
+      "hit": 145
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 15.838206486359303,
+      "ssim": 0.4397401437236487,
+      "lpips": 0.578802385677894,
+      "gt": 346,
+      "hit": 99
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1074": {
+    "idx": 1074,
+    "real": {
+     "gt": 24,
+     "hit": 24
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.404442158040748,
+      "ssim": 0.49160109031477184,
+      "lpips": 0.49025752767920494,
+      "gt": 24,
+      "hit": 24
+     },
+     "clip: attacked": {
+      "psnr": 16.154796056660064,
+      "ssim": 0.4816939014348038,
+      "lpips": 0.49115866671005887,
+      "gt": 24,
+      "hit": 24
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 16.285209163033258,
+      "ssim": 0.48746648680897825,
+      "lpips": 0.49510973567763966,
+      "gt": 24,
+      "hit": 21
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.34937626568113,
+      "ssim": 0.49833045936957493,
+      "lpips": 0.5058872600396475,
+      "gt": 24,
+      "hit": 23
+     },
+     "vae: attacked": {
+      "psnr": 15.948364137076902,
+      "ssim": 0.40033992869051316,
+      "lpips": 0.7255725140372912,
+      "gt": 24,
+      "hit": 24
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 16.704522123222777,
+      "ssim": 0.5011510823630384,
+      "lpips": 0.49826856702566147,
+      "gt": 24,
+      "hit": 24
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.460995252318906,
+      "ssim": 0.4960397985873162,
+      "lpips": 0.5207916523019472,
+      "gt": 24,
+      "hit": 24
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "1160": {
+    "idx": 1160,
+    "real": {
+     "gt": 96,
+     "hit": 96
+    },
+    "arms": {
+     "clean": {
+      "psnr": 20.36381646926553,
+      "ssim": 0.6844642890737473,
+      "lpips": 0.2984842049578826,
+      "gt": 96,
+      "hit": 96
+     },
+     "clip: attacked": {
+      "psnr": 19.592202304264365,
+      "ssim": 0.6468671439346627,
+      "lpips": 0.365444449086984,
+      "gt": 96,
+      "hit": 53
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 19.866660622417132,
+      "ssim": 0.6561151388853023,
+      "lpips": 0.4241981854041417,
+      "gt": 96,
+      "hit": 96
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 20.184356740752683,
+      "ssim": 0.6770530495177227,
+      "lpips": 0.35584847008188564,
+      "gt": 96,
+      "hit": 96
+     },
+     "vae: attacked": {
+      "psnr": 19.992059812107335,
+      "ssim": 0.4984249064956792,
+      "lpips": 0.6236049930254618,
+      "gt": 96,
+      "hit": 96
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 20.153456067649078,
+      "ssim": 0.675227495682769,
+      "lpips": 0.3810410127043724,
+      "gt": 96,
+      "hit": 94
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 20.0805573501165,
+      "ssim": 0.6545165998125909,
+      "lpips": 0.3837861306965351,
+      "gt": 96,
+      "hit": 94
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "596": {
+    "idx": 596,
+    "real": {
+     "gt": 312,
+     "hit": 312
+    },
+    "arms": {
+     "clean": {
+      "psnr": 29.20504027155697,
+      "ssim": 0.8929824138014553,
+      "lpips": 0.07394381860891978,
+      "gt": 312,
+      "hit": 260
+     },
+     "clip: attacked": {
+      "psnr": 26.208677349881594,
+      "ssim": 0.7994551164435594,
+      "lpips": 0.1903312699869275,
+      "gt": 312,
+      "hit": 299
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 19.510119271850996,
+      "ssim": 0.6691894551689398,
+      "lpips": 0.39151481663187343,
+      "gt": 312,
+      "hit": 230
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 28.34606489782658,
+      "ssim": 0.8638754611851347,
+      "lpips": 0.19164613137642542,
+      "gt": 312,
+      "hit": 274
+     },
+     "vae: attacked": {
+      "psnr": 27.29121914205922,
+      "ssim": 0.6734703887987549,
+      "lpips": 0.49483104795217514,
+      "gt": 312,
+      "hit": 237
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 18.749504666145807,
+      "ssim": 0.6743674321919976,
+      "lpips": 0.3931005336344242,
+      "gt": 312,
+      "hit": 222
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 27.18498712463969,
+      "ssim": 0.8173961712487126,
+      "lpips": 0.276180117080609,
+      "gt": 312,
+      "hit": 254
+     }
+    },
+    "control_max_abs_diff": {}
+   },
+   "813": {
+    "idx": 813,
+    "real": {
+     "gt": 243,
+     "hit": 231
+    },
+    "arms": {
+     "clean": {
+      "psnr": 16.564410186406647,
+      "ssim": 0.575423627739304,
+      "lpips": 0.5994103501240412,
+      "gt": 243,
+      "hit": 17
+     },
+     "clip: attacked": {
+      "psnr": 16.455617482424085,
+      "ssim": 0.5391285069610118,
+      "lpips": 0.6124634233613809,
+      "gt": 243,
+      "hit": 7
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 16.95973216360068,
+      "ssim": 0.5890439156334016,
+      "lpips": 0.6524430898328623,
+      "gt": 243,
+      "hit": 2
+     },
+     "clip attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.65478851538207,
+      "ssim": 0.5823725764860949,
+      "lpips": 0.6265362091362476,
+      "gt": 243,
+      "hit": 22
+     },
+     "vae: attacked": {
+      "psnr": 16.772609379697776,
+      "ssim": 0.451240395691398,
+      "lpips": 0.7552235474189123,
+      "gt": 243,
+      "hit": 16
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1": {
+      "psnr": 17.152093202418907,
+      "ssim": 0.5959936780294823,
+      "lpips": 0.7749533827106158,
+      "gt": 243,
+      "hit": 4
+     },
+     "vae attack, both defence: attacked + N 1, sigma 0.1, denoiser": {
+      "psnr": 16.943388062542223,
+      "ssim": 0.5818346111494802,
+      "lpips": 0.6138614738980929,
+      "gt": 243,
+      "hit": 4
+     }
+    },
+    "control_max_abs_diff": {}
+   }
+  }
+ },
+ "noisedef": {
+  "settings": {
+   "eps_255": 8.0,
+   "sigma": 0.1,
+   "denoiser": "adm:256x256_diffusion_uncond.pt",
+   "arm": "noise_control_N_1_sigma_0_1_denoiser"
+  },
+  "clips": {
+   "1011": {
+    "idx": 1011,
+    "input_psnr": 30.14718865034608,
+    "psnr": 15.918757073568083,
+    "ssim": 0.46846639438550747,
+    "lpips": 0.4913198941697677,
+    "gt": 346,
+    "hit": 127
+   },
+   "1074": {
+    "idx": 1074,
+    "input_psnr": 30.06933084969123,
+    "psnr": 16.47509370143575,
+    "ssim": 0.499810872545835,
+    "lpips": 0.5071472028891245,
+    "gt": 24,
+    "hit": 24
+   },
+   "1160": {
+    "idx": 1160,
+    "input_psnr": 30.06997372302243,
+    "psnr": 20.306499212271575,
+    "ssim": 0.6889098757967173,
+    "lpips": 0.3289604155967633,
+    "gt": 96,
+    "hit": 88
+   },
+   "596": {
+    "idx": 596,
+    "input_psnr": 30.17807162403122,
+    "psnr": 29.000760292880297,
+    "ssim": 0.8811675280743861,
+    "lpips": 0.12300911825150251,
+    "gt": 312,
+    "hit": 283
+   },
+   "813": {
+    "idx": 813,
+    "input_psnr": 30.069194201989863,
+    "psnr": 17.299389300509485,
+    "ssim": 0.6065257926067571,
+    "lpips": 0.6151644326746464,
+    "gt": 243,
+    "hit": 16
+   }
+  }
+ }
+}

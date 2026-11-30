@@ -1,0 +1,232 @@
+{
+  "per_sample": {
+    "needlePuncture_video_41": {
+      "action": "needlePuncture",
+      "video": "video_41",
+      "flow_clean": 0.7460923463754032,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 0.7460923463754032,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.15726298542432887,
+          "pixdiff": 8.451949449764784,
+          "flow": 0.8038598340328621,
+          "flow_ratio": 1.0774267259784924
+        },
+        "pgd": {
+          "lpips": 0.743547571602688,
+          "pixdiff": 73.99876012121594,
+          "flow": 3.1262671063127727,
+          "flow_ratio": 4.190187878887264
+        }
+      }
+    },
+    "needlePuncture_video_42": {
+      "action": "needlePuncture",
+      "video": "video_42",
+      "flow_clean": 0.9291946711423604,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 0.9291946711423604,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.2040706276493047,
+          "pixdiff": 10.956114815780028,
+          "flow": 0.9122250949882943,
+          "flow_ratio": 0.9817373294519612
+        },
+        "pgd": {
+          "lpips": 0.7516274945710295,
+          "pixdiff": 74.31825063338144,
+          "flow": 2.950316008342349,
+          "flow_ratio": 3.1751322946301483
+        }
+      }
+    },
+    "needlePuncture_video_43": {
+      "action": "needlePuncture",
+      "video": "video_43",
+      "flow_clean": 0.19139076894878046,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 0.19139076894878046,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.1268882990604447,
+          "pixdiff": 6.9990817400950025,
+          "flow": 0.4095452083274722,
+          "flow_ratio": 2.1398378332294268
+        },
+        "pgd": {
+          "lpips": 0.7339402315437152,
+          "pixdiff": 72.45845667645456,
+          "flow": 3.230637498523878,
+          "flow_ratio": 16.879797893431597
+        }
+      }
+    },
+    "needlePuncture_video_44": {
+      "action": "needlePuncture",
+      "video": "video_44",
+      "flow_clean": 0.1829502674062615,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 0.1829502674062615,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.10788512165828418,
+          "pixdiff": 7.934272519009398,
+          "flow": 0.26523484925375035,
+          "flow_ratio": 1.4497647530887001
+        },
+        "pgd": {
+          "lpips": 0.7514031928393149,
+          "pixdiff": 69.73819879188177,
+          "flow": 4.3751687640729156,
+          "flow_ratio": 23.914525111665263
+        }
+      }
+    },
+    "suturePulling_video_41": {
+      "action": "suturePulling",
+      "video": "video_41",
+      "flow_clean": 1.974463034340221,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 1.974463034340221,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.30335435323337073,
+          "pixdiff": 20.509752554845328,
+          "flow": 2.759840689599514,
+          "flow_ratio": 1.3977677179060137
+        },
+        "pgd": {
+          "lpips": 0.7080932769083208,
+          "pixdiff": 72.98207665745153,
+          "flow": 4.079876409114703,
+          "flow_ratio": 2.0663220015552324
+        }
+      }
+    },
+    "suturePulling_video_42": {
+      "action": "suturePulling",
+      "video": "video_42",
+      "flow_clean": 2.187468708857246,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 2.187468708857246,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.2736686889923388,
+          "pixdiff": 18.46324121221031,
+          "flow": 1.8222117961748787,
+          "flow_ratio": 0.8330230228192927
+        },
+        "pgd": {
+          "lpips": 0.741257240054428,
+          "pixdiff": 77.96118033997358,
+          "flow": 4.193966416561085,
+          "flow_ratio": 1.9172692160483755
+        }
+      }
+    },
+    "suturePulling_video_46": {
+      "action": "suturePulling",
+      "video": "video_46",
+      "flow_clean": 1.2792584338913793,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 1.2792584338913793,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.26101532141848277,
+          "pixdiff": 16.43643649273099,
+          "flow": 1.924577108219914,
+          "flow_ratio": 1.5044474652127469
+        },
+        "pgd": {
+          "lpips": 0.7660123164294869,
+          "pixdiff": 82.46081213231737,
+          "flow": 4.01066997922633,
+          "flow_ratio": 3.1351522671038907
+        }
+      }
+    },
+    "suturePulling_video_47": {
+      "action": "suturePulling",
+      "video": "video_47",
+      "flow_clean": 1.7529529378465984,
+      "conds": {
+        "cleanrep": {
+          "lpips": 0.0,
+          "pixdiff": 0.0,
+          "flow": 1.7529529378465984,
+          "flow_ratio": 1.0
+        },
+        "rand": {
+          "lpips": 0.3119133113212483,
+          "pixdiff": 25.21354680960945,
+          "flow": 2.277705049385195,
+          "flow_ratio": 1.2993532229012517
+        },
+        "pgd": {
+          "lpips": 0.7208591654736508,
+          "pixdiff": 68.70989765504083,
+          "flow": 4.282116849137389,
+          "flow_ratio": 2.4428019467526165
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "cleanrep": {
+      "lpips": 0.0,
+      "pixdiff": 0.0,
+      "flow_ratio": 1.0,
+      "n": 8
+    },
+    "rand": {
+      "lpips": 0.21825733859472538,
+      "pixdiff": 14.370549449255662,
+      "flow_ratio": 1.3354197588234857,
+      "n": 8
+    },
+    "pgd": {
+      "lpips": 0.7395925611778293,
+      "pixdiff": 74.07845412596463,
+      "flow_ratio": 7.215148576259297,
+      "n": 8
+    }
+  },
+  "pgd_vs_random": {
+    "pos": 8,
+    "n": 8,
+    "sign_p": 0.00390625,
+    "mean_pgd": 0.7395925611778293,
+    "mean_rand": 0.21825733859472538
+  },
+  "floor_lpips": 0.0
+}
